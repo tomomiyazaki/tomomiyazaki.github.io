@@ -37,6 +37,7 @@ Also structural data, such as chemical compounds, is my research target.
 
 # Publications
 
+- [POCA: Pareto-Optimal Curriculum Alignment for Visual Text Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_POCA_Pareto-Optimal_Curriculum_Alignment_for_Visual_Text_Generation_CVPR_2026_paper.html), CVPR, 2026
 - [LITE: Local Isometry-invariant Topology Encoding for Efficient 3D Sensing with 4D Radar Point Clouds](https://doi.org/10.1109/TIM.2026.3670542), *IEEE TIM*, 2026
 - [Vision Meets Constraints: Correcting Stray Trajectory by Utilizing Road Constraints](https://doi.org/10.1109/TVT.2026.3653691), *IEEE TVT*, 2026
 - [Multi-masking strategies for self-supervised Low- and High-level text representation learning](https://doi.org/10.1016/j.patcog.2026.113273), *Pattern Recognition*, 2026
@@ -66,7 +67,7 @@ Current:
 
 - 大阪公立大学 文書解析・知識科学研究所 客員研究員 (Visiting Researcher at Institute of Document Analysis and Knowledge Science, IDAKS) 2018.4- [**[URL]**](https://www.omu.ac.jp/orp/org/crc/idaks/)
 - 電子情報通信学会 東北支部 庶務幹事 2025/06 - 2027/06
-- IEEE SPS Sendai Chapter Treasurer, 2024/6-
+- IEEE SPS Sendai Chapter Treasurer, 2024/6 - 2026/12
 
 Previous:
 
