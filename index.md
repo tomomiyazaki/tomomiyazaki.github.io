@@ -37,6 +37,7 @@ Also structural data, such as chemical compounds, is my research target.
 
 # Publications
 
+- [Improving Adversarial Robustness via Activation Amplification and Attenuation](https://doi.org/10.1007/978-3-032-37132-4_38), ECCV, 2026
 - [POCA: Pareto-Optimal Curriculum Alignment for Visual Text Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_POCA_Pareto-Optimal_Curriculum_Alignment_for_Visual_Text_Generation_CVPR_2026_paper.html), CVPR, 2026
 - [LITE: Local Isometry-invariant Topology Encoding for Efficient 3D Sensing with 4D Radar Point Clouds](https://doi.org/10.1109/TIM.2026.3670542), *IEEE TIM*, 2026
 - [Vision Meets Constraints: Correcting Stray Trajectory by Utilizing Road Constraints](https://doi.org/10.1109/TVT.2026.3653691), *IEEE TVT*, 2026

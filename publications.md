@@ -176,9 +176,12 @@
 
 # International Conference (Refereed)
 
+1. Taiga Gonçalves, Yongsong Huang, <u>**Tomo Miyazaki**</u>, Shinichiro Omachi,  "Improving Adversarial Robustness via Activation Amplification and Attenuation"  
+   Computer Vision – ECCV 2026, vol. 17036, 2026 [**[paper]**](https://doi.org/10.1109/ICASSP55912.2026.11464068) 
+
 2. Yongsong Huang, Tzu–Hsuan Peng, <u>**Tomo Miyazaki**</u>, Xiaofeng Liu, Chun-Ting Chou, Ai-Chun Pang, Shinichiro Omachi,  
    "GTFMN: Guided Texture and Feature Modulation Network for Low-Light Image Enhancement and Super-Resolution"  
-   IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), pp. 1726-1730 [**[paper]**](https://doi.org/10.1109/ICASSP55912.2026.11464068)
+   IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), pp. 1726-1730, 2026 [**[paper]**](https://doi.org/10.1109/ICASSP55912.2026.11464068)
 
 3. Yaohou Fan, <u>**Tomo Miyazaki**</u>, Zhengmi Tang, Juan Wang, Yongsong Huang, Shinichiro Omachi  
    "Scene Text Reconstructor: A Contextual-Aware Masking Framework for Pre-training Text Detectors"  
@@ -348,349 +351,393 @@
 
 # Domestic (Non-refereed)
 
-1. Taiga Goncalves, Tomo Miyazaki, Shinichiro Omachi  
-   "Cross-Domain Multi-Targeted Adversarial Attacks by Learning Spatial Features"  
-   第28回 画像の認識・理解シンポジウム, OS3A-01, 2025 [**[<font color=red>MIRUオーディエンス賞</font>]**](https://cvim.ipsj.or.jp/MIRU2025/award.html#MIRU_Audience_Awards)　[**[<font color=red>MIRU学生奨励賞</font>]**](https://cvim.ipsj.or.jp/MIRU2025/award.html#MIRU_Student_Encouragement_Awards)
+1. Taiga Goncalves, Yongsong Huang, Tomo Miyazaki, Shinichiro Omachi  
+   "Parameter-Efficient Activation Scaling for Adversarial Robustness"  
+   第29回 画像の認識・理解シンポジウム, OS1D-02, 2026 [**[<font color=red>MIRU学生奨励賞</font>]**](https://miru-committee.github.io/miru2026/author/award/)
 
-2. 安孫子理人, 宮崎智, 大町真一郎, 藤井康寿  
-   "シーンテキスト画像の可読性評価データセットの構築"  
-   第28回 画像の認識・理解シンポジウム, IS1-033, 2025
+2. Changpei Zha, Kai Xu, Tomo Miyazaki, Shinichiro Omachi  
+   "Cross-Domain Distillation for Visual Recognition from JPEG MCU Byte Chunks"  
+   第29回 画像の認識・理解シンポジウム, IS2-042, 2026
 
-3. 石川健志, 宮崎智, 大町真一郎  
-   "拡散モデルによる汎用的で大規模な改竄シーンテキストデータセット"  
-   第28回 画像の認識・理解シンポジウム, IS1-034, 2025
+3. Yaohou Fan, Qingzhong Wang, Yongsong Huang, Junyi Liu, Tomo Miyazaki, Shinichiro Omachi  
+   "POCA: Pareto-Optimal Curriculum Alignment for Visual Text Generation"  
+   第29回 画像の認識・理解シンポジウム, IT3A-06, 2026 **[<font color=red>Invited</font>]**
 
-4. 米津啓大, 宮崎智, 大町真一郎  
-   "物体検出における合成画像データ拡張手法と学習効果の検証"  
-   第28回 画像の認識・理解シンポジウム, IS1-128, 2025
+4. Dongming Yu, Tomo Miyazaki, [Uwe Hanebeck](https://isas.iar.kit.edu/Staff_Hanebeck.php), Shinichiro Omachi  
+   "Local Isometry-Invariant Distribution Features with Superellipse Proposal Refinement for 4D Radar 3D Object Detection"  
+   第29回 画像の認識・理解シンポジウム, IS3-044, 2026
 
-5. 佐野修弥, 宮崎智, 大町真一郎  
-   "特徴量の特性と交通ルールを考慮した進路予測モデル"  
-   第28回 画像の認識・理解シンポジウム, IS1-152, 2025
+5. Jang Junyoung, 宮崎智, 大町真一郎  
+   "Test-Time Fine-Tuning 型画像圧縮における Multi-Teacher Open-Set SVD-LoRA 初期値の検討"  
+   第29回 画像の認識・理解シンポジウム, IS1-097, 2026
 
-6. 下沢陽大, 宮崎智, 大町方子, 大町真一郎  
-   "セグメンテーションの併用による群衆カウント"  
-   第28回 画像の認識・理解シンポジウム, IS2-042, 2025
+6. 田中紀羽, 宮崎智, 大町真一郎  
+   "特徴量損失及び天候判別器を用いた悪天候画像中の物体検出"  
+   第29回 画像の認識・理解シンポジウム, IS1-114, 2026
 
-7. 尾崎瞬, 宮崎智, 大町真一郎, 藤井康寿  
-   "擬似要約データセットを用いた短文テキストクエリによる動画要約"  
-   第28回 画像の認識・理解シンポジウム, IS2-092, 2025
+7. 米津啓大, 宮崎智, 大町真一郎  
+   "物体検出の学習有用性に基づく生成画像フィルタリングを用 いた合成データ拡張パイプライン"  
+   第29回 画像の認識・理解シンポジウム, IS2-189, 2026
 
-8. 髙橋翔, 宮崎智, 大町真一郎  
-   "複数解像度の画像入力によるスケーラブルな異常検知手法"  
-   第28回 画像の認識・理解シンポジウム, IS2-154, 2025
+8. 佐野修弥, 宮崎智, 大町真一郎  
+   "自動運転における致命的な予測ミスを抑制する加速・減速特徴量分離機構"  
+   第29回 画像の認識・理解シンポジウム, IS2-229, 2026
 
-9. 谷口義尚, 宮崎智, 黄永松, 大町真一郎  
-   "知識駆動マルチモーダル AI による環境材料 物性予測"  
-   第28回 画像の認識・理解シンポジウム, IS2-163, 2025
+9. 徳差聖, 宮崎智, 大町真一郎  
+   "多様な学習型画像圧縮モデルに適用可能な中間特徴変換モジュール"  
+   第29回 画像の認識・理解シンポジウム, IS3-048, 2026
 
-10. Juan Wang, Yasutomo Kawanishi, Tomo Miyazaki, ZhiJie Wang, Shinichiro Omachi  
+10. 内田 凜太郎, 宮崎 智, 大町 真一郎  
+    "コンテンツに依存しないフォントのスタイル類似度評価"  
+    第29回 画像の認識・理解シンポジウム, IS3-072, 2026
+
+11. 谷内寛人, 黄永松, 宮崎智, 大町真一郎  
+    "I2V-WOI: エッジ由来Semantic Strokeを用いたTask-Aware赤外線ー可視光変換学習"  
+    第29回 画像の認識・理解シンポジウム, IS3-115, 2026
+
+12. Taiga Goncalves, Tomo Miyazaki, Shinichiro Omachi  
+    "Cross-Domain Multi-Targeted Adversarial Attacks by Learning Spatial Features"  
+    第28回 画像の認識・理解シンポジウム, OS3A-01, 2025 [**[<font color=red>MIRUオーディエンス賞</font>]**](https://cvim.ipsj.or.jp/MIRU2025/award.html#MIRU_Audience_Awards)　[**[<font color=red>MIRU学生奨励賞</font>]**](https://cvim.ipsj.or.jp/MIRU2025/award.html#MIRU_Student_Encouragement_Awards)
+
+13. 安孫子理人, 宮崎智, 大町真一郎, 藤井康寿  
+    "シーンテキスト画像の可読性評価データセットの構築"  
+    第28回 画像の認識・理解シンポジウム, IS1-033, 2025
+
+14. 石川健志, 宮崎智, 大町真一郎  
+    "拡散モデルによる汎用的で大規模な改竄シーンテキストデータセット"  
+    第28回 画像の認識・理解シンポジウム, IS1-034, 2025
+
+15. 米津啓大, 宮崎智, 大町真一郎  
+    "物体検出における合成画像データ拡張手法と学習効果の検証"  
+    第28回 画像の認識・理解シンポジウム, IS1-128, 2025
+
+16. 佐野修弥, 宮崎智, 大町真一郎  
+    "特徴量の特性と交通ルールを考慮した進路予測モデル"  
+    第28回 画像の認識・理解シンポジウム, IS1-152, 2025
+
+17. 下沢陽大, 宮崎智, 大町方子, 大町真一郎  
+    "セグメンテーションの併用による群衆カウント"  
+    第28回 画像の認識・理解シンポジウム, IS2-042, 2025
+
+18. 尾崎瞬, 宮崎智, 大町真一郎, 藤井康寿  
+    "擬似要約データセットを用いた短文テキストクエリによる動画要約"  
+    第28回 画像の認識・理解シンポジウム, IS2-092, 2025
+
+19. 髙橋翔, 宮崎智, 大町真一郎  
+    "複数解像度の画像入力によるスケーラブルな異常検知手法"  
+    第28回 画像の認識・理解シンポジウム, IS2-154, 2025
+
+20. 谷口義尚, 宮崎智, 黄永松, 大町真一郎  
+    "知識駆動マルチモーダル AI による環境材料 物性予測"  
+    第28回 画像の認識・理解シンポジウム, IS2-163, 2025
+
+21. Juan Wang, Yasutomo Kawanishi, Tomo Miyazaki, ZhiJie Wang, Shinichiro Omachi  
     "Class-Agnostic 3D Segmentation without Manual Labels by 2D Mask Tracking"  
     第28回 画像の認識・理解シンポジウム, IS2-183, 2025
 
-11. Dongming Yu, Tomo Miyazaki, Shinichiro Omachi  
+22. Dongming Yu, Tomo Miyazaki, Shinichiro Omachi  
     "LINeR: Local-Invariant Neighborhood Representations for 3D Object Detection with 4D Radar"  
     第28回 画像の認識・理解シンポジウム, IS3-155, 2025
 
-12. 岩井翔真, 宮崎智, 大町真一郎  
+23. 岩井翔真, 宮崎智, 大町真一郎  
     "画像圧縮におけるVQGAN活用のための双条件付き学習"  
     第27回 画像の認識・理解シンポジウム, OS-2C-03, 2024 [**[<font color=red>MIRU学生奨励賞</font>]**](https://miru-committee.github.io/miru2024/author/award/)
 
-13. 高野寛己, 高久悠杜, 太田晋一 (宮城県産業技術総合センター), 宮崎智, 大町真一郎  
+24. 高野寛己, 高久悠杜, 太田晋一 (宮城県産業技術総合センター), 宮崎智, 大町真一郎  
     "生成画像を用いた工業画像マルチクラス分類と異常検知アルゴリズム性能との比較検証"  
     第27回 画像の認識・理解シンポジウム, IS-2-034, 2024 [**[<font color=red>MIRUインタラクティブ発表賞</font>]**](https://miru-committee.github.io/miru2024/author/award/)
 
-14. Taiga Goncalves, Tomo Miyazaki, Shinichiro Omachi  
+25. Taiga Goncalves, Tomo Miyazaki, Shinichiro Omachi  
     "Domain Generalizable Multi-Targeted Adversarial Attack using Dynamic Loss Weighting"  
     第27回 画像の認識・理解シンポジウム, IS-1-075, 2024 [**[<font color=red>MIRUインタラクティブ発表賞</font>]**](https://miru-committee.github.io/miru2024/author/award/)
 
-15. 石川健志, 宮崎智, 大町真一郎  
+26. 石川健志, 宮崎智, 大町真一郎  
     "Deepfake text検出：生成AIによるテキスト編集の検出手法とデータセットの開発"  
     第27回 画像の認識・理解シンポジウム, IS-1-031, 2024
 
-16. 安孫子理人, 宮崎智, 大町真一郎 (東北大), 藤井康寿 (Google DeepMind)  
+27. 安孫子理人, 宮崎智, 大町真一郎 (東北大), 藤井康寿 (Google DeepMind)  
     "品質評価モデルと拡散過程を用いた情景画像中テキストの可読性評価"  
     第27回 画像の認識・理解シンポジウム, IS-1-041, 2024
 
-17. 高橋翔, 宮崎智, 大町真一郎  
+28. 高橋翔, 宮崎智, 大町真一郎  
     "インスタンスセグメンテーションを用いた複雑性除去による異常検知手法"  
     第27回 画像の認識・理解シンポジウム, IS-1-089, 2024
 
-18. 尾崎瞬, 宮崎智, 大町真一郎, 藤井康寿 (Google DeepMind)
+29. 尾崎瞬, 宮崎智, 大町真一郎, 藤井康寿 (Google DeepMind)
     "フレームのキャプショニングを用いた動画要約学習"  
     第27回 画像の認識・理解シンポジウム, IS-1-107, 2024
 
-19. Juan Wang, ZhiJie Wang (RIKEN AIP), Tomo Miyazaki, Shinichiro Omachi (Tohoku Univ.)  
+30. Juan Wang, ZhiJie Wang (RIKEN AIP), Tomo Miyazaki, Shinichiro Omachi (Tohoku Univ.)  
     "Improved Open-Vocabulary 3D Scene Understanding via Masked Feature Alignment"  
     第27回 画像の認識・理解シンポジウム, IS-1-020, 2024
 
-20. 東桔也, 宮崎智, 大町真一郎  
+31. 東桔也, 宮崎智, 大町真一郎  
     "連合学習の通信量を削減するためのEnergyスコアを利用した知識蒸留手法の検討"  
     電子情報通信学会総合大会学生ポスターセッション, 2024 **[<font color=red>優秀ポスター賞</font>]**
 
-21. 岩井翔真, 宮崎智, 大町真一郎  
+32. 岩井翔真, 宮崎智, 大町真一郎  
     "学習済みVQGANを活用した深層画像符号化手法の検討"  
     画像符号化シンポジウム/映像メディア処理シンポジウム（PCSJ/IMPS), 2023 **[[<font color=red>ベストポスター賞</font>](https://www.pcsj-imps.org/archive/2023awards.html)]**
 
-22. 高野寛己(宮城県産業技術総合センター), 太田晋一 (宮城県産業技術総合センター), 宮崎智, 大町真一郎  
+33. 高野寛己(宮城県産業技術総合センター), 太田晋一 (宮城県産業技術総合センター), 宮崎智, 大町真一郎  
     "不整列データセットを用いた異常検知アルゴリズムの性能検証"  
     第26回 画像の認識・理解シンポジウム, IS1-42, 2023
 
-23. 阿部楓也, 岩井翔真, 宮崎智, 大町真一郎  
+34. 阿部楓也, 岩井翔真, 宮崎智, 大町真一郎  
     "生成画像を利用した少数データくずし字認識に関する検討"  
     第26回 画像の認識・理解シンポジウム, IS1-66, 2023
 
-24. 木下純哉, 宮崎智, 大町真一郎  
+35. 木下純哉, 宮崎智, 大町真一郎  
     "パーツプロトタイプを用いたくずし字認識に関する検討"  
     第26回 画像の認識・理解シンポジウム, IS1-91, 2023
 
-25. 岩井翔真, 宮崎智, 大町真一郎  
+36. 岩井翔真, 宮崎智, 大町真一郎  
     "GANを使ったマルチレート画像符号化モデルのための学習戦略の検討"  
     第26回 画像の認識・理解シンポジウム, IS2-63, 2023
 
-26. 三ツ井悠翔，宮崎智，大町真一郎  
+37. 三ツ井悠翔，宮崎智，大町真一郎  
     "Masked Image Modeling を利用した情景画像中のテキスト認識"  
     言語処理学会第29 回年次大会(NLP2023), pp.2340-2343, 2023
 
-27. 恩田 浩志, 宮崎 智, 大町 真一郎  
+38. 恩田 浩志, 宮崎 智, 大町 真一郎  
     "説明文からのテキスト領域を含む画像の生成に関する検討"  
     第25回 画像の認識・理解シンポジウム, IS1-58, 2022
 
-28. 谷本 衡哉, 大町 真一郎, 宮崎 智  
+39. 谷本 衡哉, 大町 真一郎, 宮崎 智  
     "U-Netを用いた電子部品画像からの配線検出"  
     第25回 画像の認識・理解シンポジウム, IS1-71, 2022
 
-29. 石川 太繰, 宮崎 智, 大町 真一郎  
+40. 石川 太繰, 宮崎 智, 大町 真一郎  
     "古典籍中の少数サンプル文字種認識のための文字部位認識"  
     第25回 画像の認識・理解シンポジウム, IS2-68, 2022
 
-30. 宇川 慧, 宮崎 智, 大町 真一郎
+41. 宇川 慧, 宮崎 智, 大町 真一郎
     "物体のテクスチャに注目したGANによる熱赤外線画像着色手法の検討"  
     第25回 画像の認識・理解シンポジウム, IS3-52, 2022
 
-31. 阿部 楓也, 岩井 翔真, 宮崎 智, 大町 真一郎  
+42. 阿部 楓也, 岩井 翔真, 宮崎 智, 大町 真一郎  
     "少数くずし字データ補強のための画像生成に関する検討"  
     第25回 画像の認識・理解シンポジウム, IS3-53, 2022
 
-32. 岩井 翔真, 宮崎 智, 大町 真一郎  
+43. 岩井 翔真, 宮崎 智, 大町 真一郎  
     GANを使った画像符号化における識別器に関する検討  
     第25回 画像の認識・理解シンポジウム, IS3-56, 2022
 
-33. 梶原 颯希, 宮崎 智, 大町 真一郎  
+44. 梶原 颯希, 宮崎 智, 大町 真一郎  
     "編集距離に基づいた距離学習による情景画像文字認識結果の修正に関する検討"  
     第25回 画像の認識・理解シンポジウム, IS3-80, 2022
 
-34. 内ヶ崎翔平, 菅谷至寛, 宮崎智, 大町真一郎  
+45. 内ヶ崎翔平, 菅谷至寛, 宮崎智, 大町真一郎  
     "文字の可読性を考慮した画像の高効率符号化手法の実験的検証"  
     第24回 画像の認識・理解シンポジウム, I21-34, 2021
 
-35. 石川太繰, 宮崎智, 菅谷至寛, 大町真一郎
+46. 石川太繰, 宮崎智, 菅谷至寛, 大町真一郎
     "文字部位に着目した古典籍くずし字認識に関する基礎検討"  
     第24回 画像の認識・理解シンポジウム, I31-35, 2021
 
-36. 岩井翔真, <u>**宮崎智**</u>, 菅谷至寛, 大町真一郎  
+47. 岩井翔真, <u>**宮崎智**</u>, 菅谷至寛, 大町真一郎  
     "参照型超解像による特徴転移を利用した高品質な画像符号化"  
     第24回 画像の認識・理解シンポジウム, I32-04, 2021
 
-37. Kohei Kageyama, Yoshihiro Sugaya, <u>**Tomo Miyazaki**</u>, Shinichiro Omachi  
+48. Kohei Kageyama, Yoshihiro Sugaya, <u>**Tomo Miyazaki**</u>, Shinichiro Omachi  
     "Improvement of the Usability for Indoor Navigation Exploiting Images of Information Boards"  
     2021年度電気関係学会東北支部連合大会講演論文集, 2021
 
-38. 本田大智, 菅谷至寛, <u>**宮崎 智**</u>, 大町真一郎  
+49. 本田大智, 菅谷至寛, <u>**宮崎 智**</u>, 大町真一郎  
     "歪みのあるフロアマップ上での慣性センサを用いた位置推定法の検討"  
     2020年度電気関係学会東北支部連合大会講演論文集, S04, 2020
 
-39. 西村 遼平, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+50. 西村 遼平, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "ニューラルネットワークを用いた古典籍画像からの文字検出"  
     電子情報通信学会総合大会学生ポスターセッション, 2F17, 2019
 
-40. 石田 聖, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+51. 石田 聖, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "グラフ構造に着目した分子特性の認識"  
     電子情報通信学会総合大会学生ポスターセッション, 2F19, 2019
 
-41. 中屋 悠資, 鈴木 海斗, <u>**宮崎 智**</u>, 大町 真一郎  
+52. 中屋 悠資, 鈴木 海斗, <u>**宮崎 智**</u>, 大町 真一郎  
     "部首に注目したDeep Leaningによるくずし字の認識を用いた日本古典籍の解析"  
     電子情報通信学会総合大会学生ポスターセッション, XXX, 2019
 
-42. Nguyen Manh Huy, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, and Shinichiro Omachi  
+53. Nguyen Manh Huy, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, and Shinichiro Omachi  
     "Joint Video and Language Understanding with Visual-Semantic Embedding"  
     2019年度電気関係学会東北支部連合大会講演論文集, 1H10, 2019  
     [**[<font color=red>The Best Paper Prize</font>]**](http://www.ecei.tohoku.ac.jp/ieee-sendai/event/awards2019.pdf)
 
-43. 増保純平, <u>**宮崎 智**</u>, 菅谷至寛, 大町真一郎  
+54. 増保純平, <u>**宮崎 智**</u>, 菅谷至寛, 大町真一郎  
     "ウェアラブルセンサと固定カメラを用いたユーザの注目位置推定"  
     2019年度電気関係学会東北支部連合大会講演論文集, 1F15, 2019
 
-44. 小泉翔太, 菅谷至寛, <u>**宮崎 智**</u>, 大町真一郎  
+55. 小泉翔太, 菅谷至寛, <u>**宮崎 智**</u>, 大町真一郎  
     "略地図画像からの道路領域抽出手法の検討"  
     2019年度電気関係学会東北支部連合大会講演論文集, 1F12, 2019
 
-45. 竹村貴文, 菅谷至寛, <u>**宮崎 智**</u>, 大町真一郎  
+56. 竹村貴文, 菅谷至寛, <u>**宮崎 智**</u>, 大町真一郎  
     "屋内撮影画像中の案内板までの実距離推定手法の検討"  
     2019年度電気関係学会東北支部連合大会講演論文集, 1F11, 2019
 
-46. 桑野拓朗, 菅谷至寛, <u>**宮崎 智**</u>, 大町真一郎  
+57. 桑野拓朗, 菅谷至寛, <u>**宮崎 智**</u>, 大町真一郎  
     "画像生成を取り入れた適応的符号化に関する検討"  
     2019年度電気関係学会東北支部連合大会講演論文集, 1F08, 2019
 
-47. 長崎 大, <u>**宮崎 智**</u>, 菅谷至寛, 大町真一郎  
+58. 長崎 大, <u>**宮崎 智**</u>, 菅谷至寛, 大町真一郎  
     "超解像ネットワークを利用した画像符号化手法の検討"  
     2019年度電気関係学会東北支部連合大会講演論文集, 1F07, 2019  
     [**[<font color=red>学生優秀論文賞</font>]**](https://www.ieice.org/tohoku/award/images/2019awards.pdf)
 
-48. 黄 希, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+59. 黄 希, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "Multi-Frame Super Resolution Using 3D Convolution and RNN Prediction"  
     平成30年度電気関係学会東北支部連合大会講演論文集, 2F12, 2018  
     [**[<font color=red>The Encouragement Prize</font>]**](http://www.ecei.tohoku.ac.jp/ieee-sendai/event/awards2018.pdf)
 
-49. 桑野 拓朗, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+60. 桑野 拓朗, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "超解像を用いた動画像符号化に関する検討"  
     平成30年度電気関係学会東北支部連合大会講演論文集, 1D14, 2018
 
-50. 増保 純平, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+61. 増保 純平, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "監視カメラを活用したユーザの実世界位置の推定"  
     平成30年度電気関係学会東北支部連合大会講演論文集, 1I05, 2018
 
-51. 竹村 貴文, 菅谷 至寛, <u>**宮崎 智**</u>, 大町 真一郎  
+62. 竹村 貴文, 菅谷 至寛, <u>**宮崎 智**</u>, 大町 真一郎  
     "天吊り案内板を用いた屋内ナビゲーション手法の検討"  
     平成30年度電気関係学会東北支部連合大会講演論文集, 2A07, 2018
 
-52. 佐藤 大亮, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+63. 佐藤 大亮, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "Determining Important Objects in Scene Image Using Neural Networks"  
     平成29年度電気関係学会東北支部連合大会講演論文集, 2B12, 2017  
     [**[<font color=red>The Encouragement Prize</font>]**](http://www.ecei.tohoku.ac.jp/ieee-sendai/event/2017.html)
 
-53. 八重樫 日菜子, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+64. 八重樫 日菜子, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "スパースコーディングを用いた動画像符号化に関する検討"  
     電子情報通信学会総合大会学生ポスターセッション, ISS-SP-200, 2017
 
-54. 大平 康太, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+65. 大平 康太, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "重要度を考慮した情景画像中における文字情報抽出"  
     電子情報通信学会総合大会学生ポスターセッション, ISS-SP-199, 2017
 
-55. 坂井 清士郎, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+66. 坂井 清士郎, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "文字認識を利用した環境中の日本語英字翻訳を行うウェアラブルシステムの開発"  
     平成28年度電気関係学会東北支部連合大会講演論文集, 2G04, 2016
 
-56. Kyoko Maeda, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
+67. Kyoko Maeda, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
     "Low Resolution Character Recognition Using Convolutional Neural Networks"  
     平成28年度電気関係学会東北支部連合大会講演論文集, 1A04, 2016
 
-57. Kenta Takeda, Yoshihiro Sugaya, <u>**Tomo Miyazaki**</u>, Shinichiro Omachi  
+68. Kenta Takeda, Yoshihiro Sugaya, <u>**Tomo Miyazaki**</u>, Shinichiro Omachi  
     "Signboard Extraction and Recognition in Subway Station Premises"  
     平成28年度電気関係学会東北支部連合大会講演論文集, 1A03, 2016
 
-58. 井上 慶祐, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+69. 井上 慶祐, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "スパースコーディングを用いたテキストを含む画像符号化に関する検討"  
     電子情報通信学会技術研究報告, IE2016-36, vol.116, no.119, pp.5-10, 2016
 
-59. 景山 竣, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+70. 景山 竣, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "パーツの生成による少数サンプルからのフォント生成"  
     画像の認識・理解シンポジウム (MIRU), PS3-08, 2016
 
-60. 大平 康太, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+71. 大平 康太, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "顕著性を利用した情景画像からの重要な文字列の検出"  
     画像の認識・理解シンポジウム (MIRU), PS3-42, 2016
 
-61. Toshiaki Sakai, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
+72. Toshiaki Sakai, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
     "Graph Learning with Quadratic Programming in Consideration of Class Diversity"  
     画像の認識・理解シンポジウム (MIRU), PS2-42, 2016
 
-62. 酒井 利晃, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+73. 酒井 利晃, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "非線形最小化によるグラフのモデルの構築と画像認識"  
     電子情報通信学会2016年総合大会講演論文集, D-12-96, 2016
 
-63. Shuto Shinbo, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
+74. Shuto Shinbo, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
     "Accuracy Improvement of Character Recognition Using Generated Samples by Morphing"  
     平成27年度電気関係学会東北支部連合大会講演論文集, 2A12, 2015  
     [**[<font color=red>The Best Paper Prize</font>]**](http://www.ecei.tohoku.ac.jp/ieee-sendai/event/2015.html)
 
-64. Shun Chiba, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
+75. Shun Chiba, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
     "Gaze Detection in Omnidirectional Scene by Iterative Image Matching"  
     平成27年度電気関係学会東北支部連合大会講演論文集, 2A11, 2015
 
-65. Kento Tonosaki, Yoshihiro Sugaya, <u>**Tomo Miyazaki**</u>, Shinichiro Omachi  
+76. Kento Tonosaki, Yoshihiro Sugaya, <u>**Tomo Miyazaki**</u>, Shinichiro Omachi  
     "Survey of Guide Plates and Fundamental Study of Map Image Analysis for Indoor Navigation"  
     平成27年度電気関係学会東北支部連合大会講演論文集, 1E05, 2015
 
-66. 小笠原 和也, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+77. 小笠原 和也, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "顕著性マップとGrabCutによる注目物体抽出を用いた動画像符号化"  
     平成27年度電気関係学会東北支部連合大会講演論文集, 2D10, 2015
 
-67. 千葉 駿, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+78. 千葉 駿, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "アイトラッカと全方位カメラを用いた環境中の視点位置推定"  
     電子情報通信学会技術研究報告, PRMU2014-134, vol.114, no.454, pp.101-102, 2015
 
-68. 大島 康嗣, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+79. 大島 康嗣, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "ストローク幅特徴を用いた情景画像中の文字検出"  
     電子情報通信学会技術研究報告, PRMU2014-133, vol.114, no.454, pp.99-100, 2015
 
-69. 石森 亮輔, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+80. 石森 亮輔, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "画像抽象化による分割圧縮効果改善の検討"  
     電子情報通信学会技術研究報告, PRMU2014-132, vol.114, no.454, pp.97-98, 2015
 
-70. 鳥羽 修平, 工藤 裕貴, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+81. 鳥羽 修平, 工藤 裕貴, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "動画像を用いた超低解像度文字認識"  
     電子情報通信学会技術研究報告, PRMU2014-131, vol.114, no.454, pp.95-96, 2015
 
-71. 吉田 大樹, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+82. 吉田 大樹, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "電子基板の欠陥検査のための文字認識"  
     平成27年度電気関係学会東北支部連合大会講演論文集, 1E06, 2015
 
-72. 川村 思織, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+83. 川村 思織, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "補助線を利用した文字領域抽出"  
     電子情報通信学会技術研究報告, PRMU2013-152, vol.113, no.431, pp.119-120, 2014
 
-73. 石森 亮輔, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+84. 石森 亮輔, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "オブジェクトベースの符号化のための画像抽象化を用いた分割圧縮"  
     画像符号化シンポジウム予稿集, P-4-11, 2014
 
-74. 野末 洋佑, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+85. 野末 洋佑, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "文字パラメータを利用した動画像中の文字の高効率符号化"  
     画像符号化シンポジウム予稿集, P-2-11, 2014
 
-75. Shuhei Toba, Hirotaka Kudo, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
+86. Shuhei Toba, Hirotaka Kudo, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
     "Ultra-Low Resolution Character Recognition with Increased Training Data and Image Enhancement"  
     平成26年度電気関係学会東北支部連合大会講演論文集, 2A18, 2014
 
-76. Tatsunori Tsuchiya, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
+87. Tatsunori Tsuchiya, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
     "Automatic Generation of Kanji Fonts from Sample Designs"  
     平成26年度電気関係学会東北支部連合大会講演論文集, 2A17, 2014
 
-77. Yosuke Nozue, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
+88. Yosuke Nozue, <u>**Tomo Miyazaki**</u>, Yoshihiro Sugaya, Shinichiro Omachi  
     "A Video Coding Method for Scene Text"  
     平成26年度電気関係学会東北支部連合大会講演論文集, 2A19, 2014
 
-78. 石森 亮輔, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+89. 石森 亮輔, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "抽象化を用いた画像圧縮のための領域分割"  
     平成26年度電気関係学会東北支部連合大会講演論文集, 2H14, 2014
 
-79. 大島 康嗣, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+90. 大島 康嗣, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "全方位情景画像のための2段階文字列検出"  
     画像の認識・理解シンポジウム (MIRU), SS1-42, 2014
 
-80. 鳥羽 修平, 工藤 裕貴, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+91. 鳥羽 修平, 工藤 裕貴, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "ぼけ除去及び複数フレームを利用した超低解像度文字認識"  
     画像の認識・理解シンポジウム (MIRU), SS2-50, 2014
 
-81. 土屋 達徳, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+92. 土屋 達徳, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "サンプルデザインからの漢字フォントの自動生成"  
     画像の認識・理解シンポジウム (MIRU), SS3-17, 2014
 
-82. 川村 思織, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
+93. 川村 思織, <u>**宮崎 智**</u>, 菅谷 至寛, 大町 真一郎  
     "補助線を利用した文字領域抽出"  
     画像の認識・理解シンポジウム (MIRU), SS3-45, 2014
 
-83. <u>**Tomo Miyazaki**</u>, Shinichiro Omachi, Hirotomo Aso  
+94. <u>**Tomo Miyazaki**</u>, Shinichiro Omachi, Hirotomo Aso  
     "Structure Extraction from Multiple Decorative Character Images"  
     平成21年度電気関係学会東北支部連合大会講演論文集, 2A-11, 2009  
     [<font color=red>The Best Paper Prize</font>](http://www.ecei.tohoku.ac.jp/ieee-sendai/event/2009.html)
 
-84. <u>**宮崎 智**</u>, 大町 真一郎, 阿曽 弘具  
+95. <u>**宮崎 智**</u>, 大町 真一郎, 阿曽 弘具  
     "共通拡大グラフによる飾り文字画像群からの文字構造抽出"  
     画像の認識・理解シンポジウム論文集, IS1-16, pp.506-512, 2009
 
-85. <u>**宮崎 智**</u>, 大町 真一郎, 阿曽 弘具  
+96. <u>**宮崎 智**</u>, 大町 真一郎, 阿曽 弘具  
     "重み付き最小共通スーパーグラフによるシルエット画像の構造抽出"  
     画像の認識・理解シンポジウム論文集, IS5-3, pp.1408-1413, 2008
 
@@ -740,7 +787,7 @@
    菅谷 至寛, 外崎 健人, 大町 真一郎, <u>**宮崎 智**</u>  
    2016年3月18日出願, 2017年9月28日公開
 
-# Misc:
+# Misc
 
 1. 大町真一郎, 宮崎 智  
    "情景画像中テキストの品質評価とその応用"  
