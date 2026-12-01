@@ -22,3 +22,12 @@ jobs:
         with:
           source: README.md
           output: test.html
+
+# 3. 生成されたHTMLを自動コミット＆プッシュ
+      - name: Commit and push generated HTML
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add test.html
+          #git diff --staged --quiet || git commit -m "Update index.html"
+          git push
