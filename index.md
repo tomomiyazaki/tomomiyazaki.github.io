@@ -36,6 +36,7 @@ Also structural data, such as chemical compounds, is my research target.
 
 # Publications
 
+- [Class-agnostic 3D instance segmentation by granularity-consistent automatic 2D mask tracking](https://doi.org/10.1016/j.patcog.2026.115393), *Pattern Recognition*, 2026
 - [Improving Adversarial Robustness via Activation Amplification and Attenuation](https://doi.org/10.1007/978-3-032-37132-4_38), ECCV, 2026
 - [POCA: Pareto-Optimal Curriculum Alignment for Visual Text Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_POCA_Pareto-Optimal_Curriculum_Alignment_for_Visual_Text_Generation_CVPR_2026_paper.html), CVPR, 2026
 - [LITE: Local Isometry-invariant Topology Encoding for Efficient 3D Sensing with 4D Radar Point Clouds](https://doi.org/10.1109/TIM.2026.3670542), *IEEE TIM*, 2026
@@ -87,14 +88,15 @@ Previous:
 - MIRU2019 若手プログラム委員 [**[URL]**](http://cvim.ipsj.or.jp/MIRU2019/index.php?id=wakate-committee)
 
 # Funding
+- Schmidt Sciences awards, **Co-Principal Investigator**, 2026/09-2027/09 [**[URL1]**](https://www.schmidtsciences.org/humanities-and-ai-virtual-institute/#modal-deep-learning-for-jibo-extraction-from-classical-japanese-manuscripts) [**[URL2]**](https://www.schmidtsciences.org/havi-2026-announcement/)
+- Grant-in-Aid for Scientific Research (C), **Principal Investigator**, 22K12729, 2022-2024 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-22K12729/)
+- Grant-in-Aid for Scientific Research ( B ), Co-Investigator, 20H04201, 2020-2023 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-20H04201/)
+- Grant-in-Aid for Scientific Research ( C ), **Principal Investigator**, 19K11848, 2019-2021 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-19K11848/)
+- Grant-in-Aid for Challenging Research ( Exploratory ), Co-Investigator, 18K19772, 2018-2021 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-18K19772/)
+- Grant-in-Aid for Scientific Research ( C ), Co-Investigator, 18K11546, 2018-2021 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-18K11546/)
+- Grant-in-Aid for Scientific Research ( B ), Co-Investigator, 16H02841, 2016-2019 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-16H02841/)
+- Grant-in-Aid for Research Activity start-up, **Principal Investigator**, 15H06009, 2015-2016 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-15H06009/)
 
-1. Grant-in-Aid for Scientific Research (C), **Principal Investigator**, 22K12729, 2022-2024 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-22K12729/)
-2. Grant-in-Aid for Scientific Research ( B ), Co-Investigator, 20H04201, 2020-2023 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-20H04201/)
-3. Grant-in-Aid for Scientific Research ( C ), **Principal Investigator**, 19K11848, 2019-2021 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-19K11848/)
-4. Grant-in-Aid for Challenging Research ( Exploratory ), Co-Investigator, 18K19772, 2018-2021 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-18K19772/)
-5. Grant-in-Aid for Scientific Research ( C ), Co-Investigator, 18K11546, 2018-2021 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-18K11546/)
-6. Grant-in-Aid for Scientific Research ( B ), Co-Investigator, 16H02841, 2016-2019 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-16H02841/)
-7. Grant-in-Aid for Research Activity start-up, **Principal Investigator**, 15H06009, 2015-2016 [**[URL]**](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-15H06009/)
 
 <!--
 # Reference

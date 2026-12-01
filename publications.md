@@ -4,21 +4,33 @@
 
 # Journal
 
-1. Yaohou Fan, Zhengmi Tang, <u>**Tomo Miyazaki**</u>, Yongsong Huang, Shinichiro Omachi  
+1. [Juan Wang](https://wangjuansan.github.io/), [Yasutomo Kawanishi](https://yasutomo57jp.github.io/), <u>**Tomo Miyazaki**</u>, [Zhijie Wang](https://scholar.google.com/citations?user=jjCm-hQAAAAJ&hl=en), Shinichiro Omachi  
+   "Class-agnostic 3D instance segmentation by granularity-consistent automatic 2D mask tracking"  
+   *Pattern Recognition*, vol. 185, 2027 [**[paper]**](https://doi.org/10.1016/j.patcog.2026.115393)  **IF: 9.1**
+
+1. [Hiroshi Hoshijima](https://researchmap.jp/read0112297?lang=en), <u>**Tomo Miyazaki**</u>, Shinichiro Omachi, [Daisuke Konno](https://researchmap.jp/konnodaisuke?lang=ja),[Shigekazu Sugino](https://researchmap.jp/7000014695?lang=ja), [Masanori Yamauchi](https://researchmap.jp/123412341234), Toshiya Shiga, [Kentaro Mizuta](https://researchmap.jp/read0138550)  
+  "Machine learning-based prediction of postoperative nausea and vomiting after spinal anesthesia: A retrospective observational study"  
+*PLoS One* vol. 21, no. 8, 2026 [**[paper]**](https://doi.org/10.1371/journal.pone.0333162) 
+
+1. Yongsong Huang, <u>**Tomo Miyazaki**</u>, Zhengmi Tang, Kaiyuan Jiang, Yaohou Fan, Dongming Yu, Shinichiro Omachi  
+   "Radiograph super-resolution with pixel-level masked D-MNet transformer"  
+   *APSIPA Transactions on Signal and Information Processing*, Vol. 15 No. 2 pp. 21–38, 2026 [**[paper]**](https://doi.org/10.1108/ATSIP-06-2025-0055) **IF: 2.1**
+
+1. [Yaohou Fan](https://scholar.google.dk/citations?hl=ja&user=UYO-UBYAAAAJ&view_op=list_works&sortby=pubdate), Zhengmi Tang, <u>**Tomo Miyazaki**</u>, Yongsong Huang, Shinichiro Omachi  
    "A real-driven image synthesis framework for adapting pre-trained scene text detectors"  
    *Image and Vision Computing*, Vol. 172, 2026  [**[paper]**](https://doi.org/10.1016/j.imavis.2026.106027) **IF: 5.0**
 
 2. Dongming Yu, <u>**Tomo Miyazaki**</u>, Shinichiro Omachi  
    "LITE: Local Isometry-invariant Topology Encoding for Efficient 3D Sensing with 4D Radar Point Clouds"  
-      *IEEE Transactions on Instrumentation and Measurement*, 2026  [**[paper]**](https://doi.org/10.1109/TIM.2026.3670542)  **IF: 5.9**
+   *IEEE Transactions on Instrumentation and Measurement*, 2026  [**[paper]**](https://doi.org/10.1109/TIM.2026.3670542)  **IF: 5.9**
 
 3. Shuya Sano, <u>**Tomo Miyazaki**</u>, Shinichiro Omachi  
    "Vision Meets Constraints: Correcting Stray Trajectory by Utilizing Road Constraints"  
-      *IEEE Transactions on Vehicular Technology*, 2026  [**[paper]**](https://doi.org/10.1109/TVT.2026.3653691)  **IF: 7.1**
+   *IEEE Transactions on Vehicular Technology*, 2026  [**[paper]**](https://doi.org/10.1109/TVT.2026.3653691)  **IF: 7.1**
 
 4. [Zhengmi Tang](https://scholar.google.com/citations?user=FCT8TdoAAAAJ&hl=en), Yuto Mitsui, <u>**Tomo Miyazaki**</u>, Shinichiro Omachi  
    "Multi-masking strategies for self-supervised Low- and High-level text representation learning"  
-      *Pattern Recognition*, vol. 177, pp. 113273, 2026  [**[paper]**](https://doi.org/10.1016/j.patcog.2026.113273)  **IF: 7.6**
+   *Pattern Recognition*, vol. 177, pp. 113273, 2026  [**[paper]**](https://doi.org/10.1016/j.patcog.2026.113273)  **IF: 7.6**
 
 5. Hayato Fukuoka, [Shoma Iwai](https://iwa-shi.github.io/), <u>**Tomo Miyazaki**</u>, Shinichiro Omachi  
    "Generative image compression by prediction of optimal realism levels"  
@@ -174,10 +186,14 @@
     "重み付き最小共通スーパーグラフを用いたシルエット画像認識"  
     画像電子学会誌, vol.38, no.5, pp.640-647, 2009 [**[paper]**](https://doi.org/10.11371/iieej.38.640)
 
+
+
+
 # International Conference (Refereed)
 
-1. Taiga Gonçalves, Yongsong Huang, <u>**Tomo Miyazaki**</u>, Shinichiro Omachi,  "Improving Adversarial Robustness via Activation Amplification and Attenuation"  
-   Computer Vision – ECCV 2026, vol. 17036, 2026 [**[paper]**](https://doi.org/10.1109/ICASSP55912.2026.11464068) 
+1. [Taiga Gonçalves](https://tgoncalv.github.io/), Yongsong Huang, <u>**Tomo Miyazaki**</u>, Shinichiro Omachi,  
+   "Improving Adversarial Robustness via Activation Amplification and Attenuation"  
+   Computer Vision – ECCV 2026, vol. 17036, 2026 [**[paper]**](https://doi.org/10.1007/978-3-032-37132-4_38) 
 
 2. Yongsong Huang, Tzu–Hsuan Peng, <u>**Tomo Miyazaki**</u>, Xiaofeng Liu, Chun-Ting Chou, Ai-Chun Pang, Shinichiro Omachi,  
    "GTFMN: Guided Texture and Feature Modulation Network for Low-Light Image Enhancement and Super-Resolution"  
