@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <style>
+[data-color-mode*='light'], [data-color-mode*='light'] body, .markdown-style[theme*='light'] { --color-prettylights-syntax-comment: #6e7781; --color-prettylights-syntax-constant: #0550ae; --color-prettylights-syntax-entity: #8250df; --color-prettylights-syntax-storage-modifier-import: #24292f; --color-prettylights-syntax-entity-tag: #116329; --color-prettylights-syntax-keyword: #cf222e; --color-prettylights-syntax-string: #0a3069; --color-prettylights-syntax-variable: #953800; --color-prettylights-syntax-brackethighlighter-unmatched: #82071e; --color-prettylights-syntax-invalid-illegal-text: #f6f8fa; --color-prettylights-syntax-invalid-illegal-bg: #82071e; --color-prettylights-syntax-carriage-return-text: #f6f8fa; --color-prettylights-syntax-carriage-return-bg: #cf222e; --color-prettylights-syntax-string-regexp: #116329; --color-prettylights-syntax-markup-list: #3b2300; --color-prettylights-syntax-markup-heading: #0550ae; --color-prettylights-syntax-markup-italic: #24292f; --color-prettylights-syntax-markup-bold: #24292f; --color-prettylights-syntax-markup-deleted-text: #82071e; --color-prettylights-syntax-markup-deleted-bg: #FFEBE9; --color-prettylights-syntax-markup-inserted-text: #116329; --color-prettylights-syntax-markup-inserted-bg: #dafbe1; --color-prettylights-syntax-markup-changed-text: #953800; --color-prettylights-syntax-markup-changed-bg: #ffd8b5; --color-prettylights-syntax-markup-ignored-text: #eaeef2; --color-prettylights-syntax-markup-ignored-bg: #0550ae; --color-prettylights-syntax-meta-diff-range: #8250df; --color-prettylights-syntax-brackethighlighter-angle: #57606a; --color-prettylights-syntax-sublimelinter-gutter-mark: #8c959f; --color-prettylights-syntax-constant-other-reference-link: #0a3069; --color-fg-default: #24292f; --color-fg-muted: #57606a; --color-fg-subtle: #6e7781; --color-canvas-default: #ffffff; --color-canvas-subtle: #f6f8fa; --color-border-default: #d0d7de; --color-border-muted: hsla(210,18%,87%,1); --color-neutral-muted: rgba(175,184,193,0.2); --color-accent-fg: #0969da; --color-accent-emphasis: #0969da; --color-attention-subtle: #fff8c5; --color-danger-fg: #cf222e; }
+[data-color-mode*='dark'], [data-color-mode*='dark'] body, .markdown-style[theme*='dark'] { --color-prettylights-syntax-comment: #8b949e; --color-prettylights-syntax-constant: #79c0ff; --color-prettylights-syntax-entity: #d2a8ff; --color-prettylights-syntax-storage-modifier-import: #c9d1d9; --color-prettylights-syntax-entity-tag: #7ee787; --color-prettylights-syntax-keyword: #ff7b72; --color-prettylights-syntax-string: #a5d6ff; --color-prettylights-syntax-variable: #ffa657; --color-prettylights-syntax-brackethighlighter-unmatched: #f85149; --color-prettylights-syntax-invalid-illegal-text: #f0f6fc; --color-prettylights-syntax-invalid-illegal-bg: #8e1519; --color-prettylights-syntax-carriage-return-text: #f0f6fc; --color-prettylights-syntax-carriage-return-bg: #b62324; --color-prettylights-syntax-string-regexp: #7ee787; --color-prettylights-syntax-markup-list: #f2cc60; --color-prettylights-syntax-markup-heading: #1f6feb; --color-prettylights-syntax-markup-italic: #c9d1d9; --color-prettylights-syntax-markup-bold: #c9d1d9; --color-prettylights-syntax-markup-deleted-text: #ffdcd7; --color-prettylights-syntax-markup-deleted-bg: #67060c; --color-prettylights-syntax-markup-inserted-text: #aff5b4; --color-prettylights-syntax-markup-inserted-bg: #033a16; --color-prettylights-syntax-markup-changed-text: #ffdfb6; --color-prettylights-syntax-markup-changed-bg: #5a1e02; --color-prettylights-syntax-markup-ignored-text: #c9d1d9; --color-prettylights-syntax-markup-ignored-bg: #1158c7; --color-prettylights-syntax-meta-diff-range: #d2a8ff; --color-prettylights-syntax-brackethighlighter-angle: #8b949e; --color-prettylights-syntax-sublimelinter-gutter-mark: #484f58; --color-prettylights-syntax-constant-other-reference-link: #a5d6ff; --color-fg-default: #c9d1d9; --color-fg-muted: #8b949e; --color-fg-subtle: #484f58; --color-canvas-default: #0d1117; --color-canvas-subtle: #161b22; --color-border-default: #30363d; --color-border-muted: #21262d; --color-neutral-muted: rgba(110,118,129,0.4); --color-accent-fg: #58a6ff; --color-accent-emphasis: #1f6feb; --color-attention-subtle: rgba(187,128,9,0.15); --color-danger-fg: #f85149; }
+.markdown-style { display: block; -webkit-text-size-adjust: 100%; font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji"; font-size: 16px; line-height: 1.5; word-wrap: break-word; color: var(--color-fg-default); background-color: var(--color-canvas-default); } .markdown-style details, .markdown-style figcaption, .markdown-style figure { display: block; } .markdown-style summary { display: list-item; } .markdown-style [hidden] { display: none !important; } .markdown-style a { background-color: transparent; color: var(--color-accent-fg); text-decoration: none; } .markdown-style a:active, .markdown-style a:hover { outline-width: 0; } .markdown-style abbr[title] { border-bottom: none; text-decoration: underline dotted; } .markdown-style b, .markdown-style strong { font-weight: 600; } .markdown-style dfn { font-style: italic; } .markdown-style h1 { margin: .67em 0; font-weight: 600; padding-bottom: .3em; font-size: 2em; border-bottom: 1px solid var(--color-border-muted); } .markdown-style mark { background-color: var(--color-attention-subtle); color: var(--color-text-primary); } .markdown-style small { font-size: 90%; } .markdown-style sub, .markdown-style sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseline; } .markdown-style sub { bottom: -0.25em; } .markdown-style sup { top: -0.5em; } .markdown-style img { border-style: none; max-width: 100%; box-sizing: content-box; background-color: var(--color-canvas-default); } .markdown-style code, .markdown-style kbd, .markdown-style pre, .markdown-style samp { font-family: monospace,monospace; font-size: 1em; } .markdown-style figure { margin: 1em 40px; } .markdown-style hr { box-sizing: content-box; overflow: hidden; background: transparent; border-bottom: 1px solid var(--color-border-muted); height: .25em; padding: 0; margin: 24px 0; background-color: var(--color-border-default); border: 0; } .markdown-style input { font: inherit; margin: 0; overflow: visible; font-family: inherit; font-size: inherit; line-height: inherit; } .markdown-style [type=button], .markdown-style [type=reset], .markdown-style [type=submit] { -webkit-appearance: button; } .markdown-style [type=button]::-moz-focus-inner, .markdown-style [type=reset]::-moz-focus-inner, .markdown-style [type=submit]::-moz-focus-inner { border-style: none; padding: 0; } .markdown-style [type=button]:-moz-focusring, .markdown-style [type=reset]:-moz-focusring, .markdown-style [type=submit]:-moz-focusring { outline: 1px dotted ButtonText; } .markdown-style [type=checkbox], .markdown-style [type=radio] { box-sizing: border-box; padding: 0; } .markdown-style [type=number]::-webkit-inner-spin-button, .markdown-style [type=number]::-webkit-outer-spin-button { height: auto; } .markdown-style [type=search] { -webkit-appearance: textfield; outline-offset: -2px; } .markdown-style [type=search]::-webkit-search-cancel-button, .markdown-style [type=search]::-webkit-search-decoration { -webkit-appearance: none; } .markdown-style ::-webkit-input-placeholder { color: inherit; opacity: .54; } .markdown-style ::-webkit-file-upload-button { -webkit-appearance: button; font: inherit; } .markdown-style a:hover { text-decoration: underline; } .markdown-style hr::before { display: table; content: ""; } .markdown-style hr::after { display: table; clear: both; content: ""; } .markdown-style table { border-spacing: 0; border-collapse: collapse; display: block; width: max-content; max-width: 100%; overflow: auto; } .markdown-style td, .markdown-style th { padding: 0; } .markdown-style details summary { cursor: pointer; } .markdown-style details:not([open])>*:not(summary) { display: none !important; } .markdown-style kbd { display: inline-block; padding: 3px 5px; font: 11px ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace,Helvetica,Arial,sans-serif; line-height: 10px; color: var(--color-fg-default); vertical-align: middle; background-color: var(--color-canvas-subtle); border: solid 1px var(--color-neutral-muted); border-bottom-color: var(--color-neutral-muted); border-radius: 6px; box-shadow: inset 0 -1px 0 var(--color-neutral-muted); } .markdown-style h1, .markdown-style h2, .markdown-style h3, .markdown-style h4, .markdown-style h5, .markdown-style h6 { margin-top: 24px; margin-bottom: 16px; font-weight: 600; line-height: 1.25; } .markdown-style h2 { font-weight: 600; padding-bottom: .3em; font-size: 1.5em; border-bottom: 1px solid var(--color-border-muted); } .markdown-style h3 { font-weight: 600; font-size: 1.25em; } .markdown-style h4 { font-weight: 600; font-size: 1em; } .markdown-style h5 { font-weight: 600; font-size: .875em; } .markdown-style h6 { font-weight: 600; font-size: .85em; color: var(--color-fg-muted); } .markdown-style p { margin-top: 0; margin-bottom: 10px; } .markdown-style blockquote { margin: 0; padding: 0 1em; color: var(--color-fg-muted); border-left: .25em solid var(--color-border-default); } .markdown-style ul, .markdown-style ol { margin-top: 0; margin-bottom: 0; padding-left: 2em; } .markdown-style ol ol, .markdown-style ul ol { list-style-type: lower-roman; } .markdown-style ul ul ol, .markdown-style ul ol ol, .markdown-style ol ul ol, .markdown-style ol ol ol { list-style-type: lower-alpha; } .markdown-style dd { margin-left: 0; } .markdown-style tt, .markdown-style code { font-family: ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace,Helvetica,Arial,sans-serif; font-size: 12px; } .markdown-style pre { margin-top: 0; margin-bottom: 0; font-family: ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace,Helvetica,Arial,sans-serif; font-size: 12px; word-wrap: normal; } .markdown-style .octicon { display: inline-block; overflow: visible !important; vertical-align: text-bottom; fill: currentColor; } .markdown-style ::placeholder { color: var(--color-fg-subtle); opacity: 1; } .markdown-style input::-webkit-outer-spin-button, .markdown-style input::-webkit-inner-spin-button { margin: 0; -webkit-appearance: none; appearance: none; }
+.markdown-style .token.comment, .markdown-style .token.prolog, .markdown-style .token.doctype, .markdown-style .token.cdata { color: var(--color-prettylights-syntax-comment); } .markdown-style .token.namespace { opacity: 0.7; } .markdown-style .token.tag, .markdown-style .token.selector, .markdown-style .token.constant, .markdown-style .token.symbol, .markdown-style .token.deleted { color: var(--color-prettylights-syntax-entity-tag); } .markdown-style .token.maybe-class-name { color: var(--color-prettylights-syntax-variable); } .markdown-style .token.property-access, .markdown-style .token.operator, .markdown-style .token.boolean, .markdown-style .token.number, .markdown-style .token.selector .markdown-style .token.class, .markdown-style .token.attr-name, .markdown-style .token.string, .markdown-style .token.char, .markdown-style .token.builtin { color: var(--color-prettylights-syntax-constant); } .markdown-style .token.deleted { color: var(--color-prettylights-syntax-markup-deleted-text); } .markdown-style .token.property { color: var(--color-prettylights-syntax-constant); } .markdown-style .token.punctuation { color: var(--color-prettylights-syntax-markup-bold); } .markdown-style .token.function { color: var(--color-prettylights-syntax-entity); } .markdown-style .code-line .token.deleted { background-color: var(--color-prettylights-syntax-markup-deleted-bg); } .markdown-style .token.inserted { color: var(--color-prettylights-syntax-markup-inserted-text); } .markdown-style .code-line .token.inserted { background-color: var(--color-prettylights-syntax-markup-inserted-bg); } .markdown-style .token.variable { color: var(--color-prettylights-syntax-constant); } .markdown-style .token.entity, .markdown-style .token.url, .language-css .markdown-style .token.string, .style .markdown-style .token.string { color: var(--color-prettylights-syntax-string); } .markdown-style .token.color, .markdown-style .token.atrule, .markdown-style .token.attr-value, .markdown-style .token.function, .markdown-style .token.class-name { color: var(--color-prettylights-syntax-string); } .markdown-style .token.rule, .markdown-style .token.regex, .markdown-style .token.important, .markdown-style .token.keyword { color: var(--color-prettylights-syntax-keyword); } .markdown-style .token.coord { color: var(--color-prettylights-syntax-meta-diff-range); } .markdown-style .token.important, .markdown-style .token.bold { font-weight: bold; } .markdown-style .token.italic { font-style: italic; } .markdown-style .token.entity { cursor: help; }
+.markdown-style [data-catalyst] { display: block; } .markdown-style g-emoji { font-family: "Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol"; font-size: 1em; font-style: normal !important; font-weight: 400; line-height: 1; vertical-align: -0.075em; } .markdown-style g-emoji img { width: 1em; height: 1em; } .markdown-style::before { display: table; content: ""; } .markdown-style::after { display: table; clear: both; content: ""; } .markdown-style>*:first-child { margin-top: 0 !important; } .markdown-style>*:last-child { margin-bottom: 0 !important; } .markdown-style a:not([href]) { color: inherit; text-decoration: none; } .markdown-style .absent { color: var(--color-danger-fg); } .markdown-style a.anchor { float: left; padding-right: 4px; margin-left: -20px; line-height: 1; } .markdown-style a.anchor:focus { outline: none; } .markdown-style p, .markdown-style blockquote, .markdown-style ul, .markdown-style ol, .markdown-style dl, .markdown-style table, .markdown-style pre, .markdown-style details { margin-top: 0; margin-bottom: 16px; } .markdown-style blockquote>:first-child { margin-top: 0; } .markdown-style blockquote>:last-child { margin-bottom: 0; } .markdown-style sup>a::before { content: "["; } .markdown-style sup>a::after { content: "]"; }
+.markdown-style .octicon-video { border: 1px solid #d0d7de !important; border-radius: 6px !important; display: block; } .markdown-style .octicon-video summary { border-bottom: 1px solid #d0d7de !important; padding: 8px 16px !important; cursor: pointer; } .markdown-style .octicon-video > video { display: block !important; max-width: 100% !important; padding: 2px; box-sizing: border-box; border-bottom-right-radius: 6px !important; border-bottom-left-radius: 6px !important; } .markdown-style details.octicon-video:not([open])>*:not(summary) { display: none !important; } .markdown-style details.octicon-video:not([open]) > summary { border-bottom: 0 !important; } .markdown-style h1 .octicon-link, .markdown-style h2 .octicon-link, .markdown-style h3 .octicon-link, .markdown-style h4 .octicon-link, .markdown-style h5 .octicon-link, .markdown-style h6 .octicon-link { color: var(--color-fg-default); vertical-align: middle; visibility: hidden; } .markdown-style h1:hover .anchor, .markdown-style h2:hover .anchor, .markdown-style h3:hover .anchor, .markdown-style h4:hover .anchor, .markdown-style h5:hover .anchor, .markdown-style h6:hover .anchor { text-decoration: none; } .markdown-style h1:hover .anchor .octicon-link, .markdown-style h2:hover .anchor .octicon-link, .markdown-style h3:hover .anchor .octicon-link, .markdown-style h4:hover .anchor .octicon-link, .markdown-style h5:hover .anchor .octicon-link, .markdown-style h6:hover .anchor .octicon-link { visibility: visible; } .markdown-style h1 tt, .markdown-style h1 code, .markdown-style h2 tt, .markdown-style h2 code, .markdown-style h3 tt, .markdown-style h3 code, .markdown-style h4 tt, .markdown-style h4 code, .markdown-style h5 tt, .markdown-style h5 code, .markdown-style h6 tt, .markdown-style h6 code { padding: 0 .2em; font-size: inherit; } .markdown-style ul.no-list, .markdown-style ol.no-list { padding: 0; list-style-type: none; } .markdown-style ol[type="1"] { list-style-type: decimal; } .markdown-style ol[type=a] { list-style-type: lower-alpha; } .markdown-style ol[type=i] { list-style-type: lower-roman; } .markdown-style div>ol:not([type]) { list-style-type: decimal; } .markdown-style ul ul, .markdown-style ul ol, .markdown-style ol ol, .markdown-style ol ul { margin-top: 0; margin-bottom: 0; } .markdown-style li>p { margin-top: 16px; } .markdown-style li+li { margin-top: .25em; } .markdown-style dl { padding: 0; } .markdown-style dl dt { padding: 0; margin-top: 16px; font-size: 1em; font-style: italic; font-weight: 600; } .markdown-style dl dd { padding: 0 16px; margin-bottom: 16px; } .markdown-style table th { font-weight: 600; } .markdown-style table th, .markdown-style table td { padding: 6px 13px; border: 1px solid var(--color-border-default); } .markdown-style table tr { background-color: var(--color-canvas-default); border-top: 1px solid var(--color-border-muted); } .markdown-style table tr:nth-child(2n) { background-color: var(--color-canvas-subtle); } .markdown-style table img { background-color: transparent; vertical-align: middle; } .markdown-style img[align=right] { padding-left: 20px; } .markdown-style img[align=left] { padding-right: 20px; } .markdown-style .emoji { max-width: none; vertical-align: text-top; background-color: transparent; } .markdown-style span.frame { display: block; overflow: hidden; } .markdown-style span.frame>span { display: block; float: left; width: auto; padding: 7px; margin: 13px 0 0; overflow: hidden; border: 1px solid var(--color-border-default); } .markdown-style span.frame span img { display: block; float: left; } .markdown-style span.frame span span { display: block; padding: 5px 0 0; clear: both; color: var(--color-fg-default); } .markdown-style span.align-center { display: block; overflow: hidden; clear: both; } .markdown-style span.align-center>span { display: block; margin: 13px auto 0; overflow: hidden; text-align: center; } .markdown-style span.align-center span img { margin: 0 auto; text-align: center; } .markdown-style span.align-right { display: block; overflow: hidden; clear: both; } .markdown-style span.align-right>span { display: block; margin: 13px 0 0; overflow: hidden; text-align: right; } .markdown-style span.align-right span img { margin: 0; text-align: right; } .markdown-style span.float-left { display: block; float: left; margin-right: 13px; overflow: hidden; } .markdown-style span.float-left span { margin: 13px 0 0; } .markdown-style span.float-right { display: block; float: right; margin-left: 13px; overflow: hidden; } .markdown-style span.float-right>span { display: block; margin: 13px auto 0; overflow: hidden; text-align: right; } .markdown-style code, .markdown-style tt { padding: .2em .4em; margin: 0; font-size: 85%; background-color: var(--color-neutral-muted); border-radius: 6px; } .markdown-style code br, .markdown-style tt br { display: none; } .markdown-style del code { text-decoration: inherit; } .markdown-style pre code { font-size: 100%; } .markdown-style pre>code { padding: 0; margin: 0; word-break: normal; white-space: pre; background: transparent; border: 0; } .markdown-style pre { position: relative; font-size: 85%; line-height: 1.45; background-color: var(--color-canvas-subtle); border-radius: 6px; } .markdown-style pre code, .markdown-style pre tt { display: inline; max-width: auto; padding: 0; margin: 0; overflow: visible; line-height: inherit; word-wrap: normal; background-color: transparent; border: 0; } .markdown-style pre > code { padding: 16px; overflow: auto; display: block; } .markdown-style .csv-data td, .markdown-style .csv-data th { padding: 5px; overflow: hidden; font-size: 12px; line-height: 1; text-align: left; white-space: nowrap; } .markdown-style .csv-data .blob-num { padding: 10px 8px 9px; text-align: right; background: var(--color-canvas-default); border: 0; } .markdown-style .csv-data tr { border-top: 0; } .markdown-style .csv-data th { font-weight: 600; background: var(--color-canvas-subtle); border-top: 0; } .markdown-style .footnotes { font-size: 12px; color: var(--color-fg-muted); border-top: 1px solid var(--color-border-default); } .markdown-style .footnotes ol { padding-left: 16px; } .markdown-style .footnotes li { position: relative; } .markdown-style .footnotes li:target::before { position: absolute; top: -8px; right: -8px; bottom: -8px; left: -24px; pointer-events: none; content: ""; border: 2px solid var(--color-accent-emphasis); border-radius: 6px; } .markdown-style .footnotes li:target { color: var(--color-fg-default); } .markdown-style .footnotes .data-footnote-backref g-emoji { font-family: monospace; } .markdown-style .task-list-item { list-style-type: none; } .markdown-style .task-list-item label { font-weight: 400; } .markdown-style .task-list-item.enabled label { cursor: pointer; } .markdown-style .task-list-item+.task-list-item { margin-top: 3px; } .markdown-style .task-list-item .handle { display: none; } .markdown-style .task-list-item-checkbox, .markdown-style input[type="checkbox"] { margin: 0 .2em .25em -1.6em; vertical-align: middle; } .markdown-style .contains-task-list:dir(rtl) .task-list-item-checkbox, .markdown-style .contains-task-list:dir(rtl) input[type="checkbox"] { margin: 0 -1.6em .25em .2em; } .markdown-style ::-webkit-calendar-picker-indicator { filter: invert(50%); }
+
+/** copy button style **/
+.markdown-style pre .copied {
+  display: flex;
+  position: absolute;
+  cursor: pointer;
+  color: #a5afbb;
+  top: 6px;
+  right: 6px;
+  border-radius: 5px;
+  background: #82828226;
+  padding: 6px;
+  font-size: 12px;
+  transition: all .3s;
+}
+.markdown-style pre .copied:not(.active) { visibility: hidden; }
+.markdown-style pre:hover .copied { visibility: visible; }
+.markdown-style pre:hover .copied:hover { background: #4caf50; color: #fff; }
+.markdown-style pre:hover .copied:active,
+.markdown-style pre .copied.active { background: #2e9b33; color: #fff; }
+.markdown-style pre .copied svg { position: relative; }
+.markdown-style pre .copied .octicon-copy { display: block; }
+.markdown-style pre .copied .octicon-check { display: none; }
+.markdown-style pre .active .octicon-copy { display: none; }
+.markdown-style pre .active .octicon-check { display: block; }
+
+/** octicon style **/
+.markdown-style h1:hover a.anchor .octicon-link:before,
+.markdown-style h2:hover a.anchor .octicon-link:before,
+.markdown-style h3:hover a.anchor .octicon-link:before,
+.markdown-style h4:hover a.anchor .octicon-link:before,
+.markdown-style h5:hover a.anchor .octicon-link:before,
+.markdown-style h6:hover a.anchor .octicon-link:before {
+  width: 16px;
+  height: 16px;
+  content: ' ';
+  display: inline-block;
+  background-color: currentColor;
+  -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' version='1.1' aria-hidden='true'><path fill-rule='evenodd' d='M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z'></path></svg>");
+  mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' version='1.1' aria-hidden='true'><path fill-rule='evenodd' d='M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z'></path></svg>");
+}
+
+.markdown-style ::-webkit-scrollbar {
+  background: transparent;
+  width: 8px;
+  height: 8px;
+}
+
+.markdown-style ::-webkit-scrollbar-thumb {
+  background: var(--color-fg-muted);
+  border-radius: 10px;
+}
+</style>
+  </head>
+  <body><dark-mode style="position: fixed; top: 8px; left: 10px; z-index: 999;;display: none;" dark="Dark" light="Light" permanent="true"></dark-mode><script>const t=document;const e="_dark_mode_theme_";const s="permanent";const o="colorschemechange";const i="permanentcolorscheme";const h="light";const r="dark";const n=(t,e,s=e)=>{Object.defineProperty(t,s,{enumerable:true,get(){const t=this.getAttribute(e);return t===null?"":t},set(t){this.setAttribute(e,t)}})};const c=(t,e,s=e)=>{Object.defineProperty(t,s,{enumerable:true,get(){return this.hasAttribute(e)},set(t){if(t){this.setAttribute(e,"")}else{this.removeAttribute(e)}}})};class a extends HTMLElement{static get observedAttributes(){return["mode",h,r,s]}LOCAL_NANE=e;constructor(){super();this.t()}connectedCallback(){n(this,"mode");n(this,r);n(this,h);c(this,s);const a=localStorage.getItem(e);if(a&&[h,r].includes(a)){this.mode=a;this.permanent=true}if(this.permanent&&!a){localStorage.setItem(e,this.mode)}const l=[h,r].includes(a);if(this.permanent&&a){this.o()}else{if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){this.mode=r;this.o()}if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches){this.mode=h;this.o()}}if(!this.permanent&&!l){window.matchMedia("(prefers-color-scheme: light)").onchange=t=>{this.mode=t.matches?h:r;this.o()};window.matchMedia("(prefers-color-scheme: dark)").onchange=t=>{this.mode=t.matches?r:h;this.o()}}const d=new MutationObserver(((s,h)=>{this.mode=t.documentElement.dataset.colorMode;if(this.permanent&&l){localStorage.setItem(e,this.mode);this.i(i,{permanent:this.permanent})}this.h();this.i(o,{colorScheme:this.mode})}));d.observe(t.documentElement,{attributes:true});this.i(o,{colorScheme:this.mode});this.h()}attributeChangedCallback(t,s,o){if(t==="mode"&&s!==o&&[h,r].includes(o)){const t=localStorage.getItem(e);if(this.mode===t){this.mode=o;this.h();this.o()}else if(this.mode&&this.mode!==t){this.h();this.o()}}else if((t===h||t===r)&&s!==o){this.h()}if(t==="permanent"&&typeof this.permanent==="boolean"){this.permanent?localStorage.setItem(e,this.mode):localStorage.removeItem(e)}}o(){t.documentElement.setAttribute("data-color-mode",this.mode)}h(){this.icon.textContent=this.mode===h?"🌒":"🌞";this.text.textContent=this.mode===h?this.getAttribute(r):this.getAttribute(h);if(!this.text.textContent&&this.text.parentElement&&this.text){this.text.parentElement.removeChild(this.text)}}t(){var s=this.attachShadow({mode:"open"});this.label=t.createElement("span");this.label.setAttribute("class","wrapper");this.label.onclick=()=>{this.mode=this.mode===h?r:h;if(this.permanent){localStorage.setItem(e,this.mode)}this.o();this.h()};s.appendChild(this.label);this.icon=t.createElement("span");this.icon.part="icon";this.label.appendChild(this.icon);this.text=t.createElement("span");this.text.part="text";this.label.appendChild(this.text);const o=`
+[data-color-mode*='dark'], [data-color-mode*='dark'] body {
+  color-scheme: dark;
+  --color-theme-bg: #0d1117;
+  --color-theme-text: #c9d1d9;
+  background-color: var(--color-theme-bg);
+  color: var(--color-theme-text);
+}
+
+[data-color-mode*='light'], [data-color-mode*='light'] body {
+  color-scheme: light;
+  --color-theme-bg: #fff;
+  --color-theme-text: #24292f;
+  background-color: var(--color-theme-bg);
+  color: var(--color-theme-text);
+}`;const i="_dark_mode_style_";const n=t.getElementById(i);if(!n){var c=t.createElement("style");c.id=i;c.textContent=o;t.head.appendChild(c)}var a=t.createElement("style");a.textContent=`
+    .wrapper { cursor: pointer; user-select: none; position: relative; }
+    .wrapper > span + span { margin-left: .4rem; }
+    `;s.appendChild(a)}i(t,e){this.dispatchEvent(new CustomEvent(t,{bubbles:true,composed:true,detail:e}))}}customElements.define("dark-mode",a);</script><div style="max-width: 960px; margin: 0 auto 60px auto; padding: 8px;" class="markdown-style">
+    <p><a href="./index.html">HOME</a></p>
+    <p><a href="https://arxiv.org/a/miyazaki_t_1.html">Preprints</a></p>
+    <h1 id="journal"><a class="anchor" aria-hidden="true" tabindex="-1" href="#journal"><span class="octicon octicon-link"></span></a>Journal</h1>
+    <ol reversed>
+      <li>
+        <p>Yaohou Fan, Zhengmi Tang, <u><strong>Tomo Miyazaki</strong></u>, Yongsong Huang, Shinichiro Omachi<br>"A real-driven image synthesis framework for adapting pre-trained scene text detectors"<br><em>Image and Vision Computing</em>, Vol. 172, 2026 <a href="https://doi.org/10.1016/j.imavis.2026.106027"><strong>[paper]</strong></a> <strong>IF: 5.0</strong></p>
+      </li>
+      <li>
+        <p>Dongming Yu, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"LITE: Local Isometry-invariant Topology Encoding for Efficient 3D Sensing with 4D Radar Point Clouds"<br><em>IEEE Transactions on Instrumentation and Measurement</em>, 2026 <a href="https://doi.org/10.1109/TIM.2026.3670542"><strong>[paper]</strong></a> <strong>IF: 5.9</strong></p>
+      </li>
+      <li>
+        <p>Shuya Sano, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Vision Meets Constraints: Correcting Stray Trajectory by Utilizing Road Constraints"<br><em>IEEE Transactions on Vehicular Technology</em>, 2026 <a href="https://doi.org/10.1109/TVT.2026.3653691"><strong>[paper]</strong></a> <strong>IF: 7.1</strong></p>
+      </li>
+      <li>
+        <p><a href="https://scholar.google.com/citations?user=FCT8TdoAAAAJ&#x26;hl=en">Zhengmi Tang</a>, Yuto Mitsui, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Multi-masking strategies for self-supervised Low- and High-level text representation learning"<br><em>Pattern Recognition</em>, vol. 177, pp. 113273, 2026 <a href="https://doi.org/10.1016/j.patcog.2026.113273"><strong>[paper]</strong></a> <strong>IF: 7.6</strong></p>
+      </li>
+      <li>
+        <p>Hayato Fukuoka, <a href="https://iwa-shi.github.io/">Shoma Iwai</a>, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Generative image compression by prediction of optimal realism levels"<br><em>Pattern Recognition</em>, vol. 172, pp. 112550, 2026 <a href="https://doi.org/10.1016/j.patcog.2025.112550"><strong>[paper]</strong></a> <strong>IF: 7.6</strong></p>
+      </li>
+      <li>
+        <p><a href="https://hyongsong.work/">Yongsong Huang</a>, <u><strong>Tomo Miyazaki</strong></u>, <a href="https://medicine.yale.edu/profile/xiaofeng-liu/">Xiaofeng Liu</a>, Shinichiro Omachi<br>"Infrared Image Super-Resolution: A Systematic Review and Future Trends"<br><em>IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing</em>, vol. 18, pp. 25439-25463, 2025 <a href="https://doi.org/10.1109/JSTARS.2025.3614673"><strong>[paper]</strong></a> <strong>IF: 5.3</strong></p>
+      </li>
+      <li>
+        <p><a href="https://hyongsong.work/">Yongsong Huang</a>, <u><strong>Tomo Miyazaki</strong></u>, <a href="https://medicine.yale.edu/profile/xiaofeng-liu/">Xiaofeng Liu</a>, Shinichiro Omachi<br>"IRSRMamba: Infrared Image Super-Resolution via Mamba-Based Wavelet Transform Feature Modulation Model"<br><em>IEEE Transactions on Geoscience and Remote Sensing</em>,vol. 63, pp. 1-16, 2025 <a href="https://doi.org/10.1109/TGRS.2025.3584385"><strong>[paper]</strong></a> <strong>IF: 8.6</strong></p>
+      </li>
+      <li>
+        <p><a href="https://scholar.google.com/citations?user=FCT8TdoAAAAJ&#x26;hl=en">Zhengmi Tang</a>, <u><strong>Tomo Miyazaki</strong></u>, <a href="https://scholar.google.com/citations?user=jjCm-hQAAAAJ&#x26;hl=en">Zhijie Wang</a>, <a href="https://hyongsong.work/">Yongsong Huang</a>, <a href="https://scholar.google.co.jp/citations?user=BxIMCuAAAAAJ&#x26;hl=ja">Jonathan Pradana Mailoa</a>, <a href="http://www.iic.ecei.tohoku.ac.jp/~machi/index-j.html">Shinichiro Omachi</a>,<br>"VQ-STE: Scene Text Erasing With Mask Refinement and Vector-quantized Texture Dictionary"<br><em>Knowledge-Based Systems</em>, pp.113306, 2025 <a href="https://doi.org/10.1016/j.knosys.2025.113306"><strong>[paper]</strong></a> <strong>IF: 7.2</strong></p>
+      </li>
+      <li>
+        <p><a href="https://hyongsong.work/">Yongsong Huang</a>, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Texture and noise dual adaptation for infrared image super-resolution"<br><em>Pattern Recognition</em>, 111449, 2025 <a href="https://doi.org/10.1016/j.patcog.2025.111449"><strong>[paper]</strong></a> <strong>IF: 7.5</strong></p>
+      </li>
+      <li>
+        <p><a href="https://iwa-shi.github.io/">Shoma Iwai</a>, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Dual-Conditioned Training to Exploit Pre-Trained Codebook-Based Generative Model in Image Compression"<br><em>IEEE Access</em>, vol. 12, pp.198184 - 198200, 2024 <a href="https://doi.org/10.1109/ACCESS.2024.3522238"><strong>[paper]</strong></a> <strong>IF: 3.4</strong></p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u> Zirui Guo, Shinichiro Omachi<br>"Lightweight Reference-Based Video Super-Resolution Using Deformable Convolution"<br><em>Information</em>, vol. 15, no. 11, 718, 2024 <a href="https://doi.org/10.3390/info15110718"><strong>[paper]</strong></a> <strong>IF: 2.4</strong></p>
+      </li>
+      <li>
+        <p><a href="https://wangjuansan.github.io/">Juan Wang</a>, Zhijie Wang, <u><strong>Tomo Miyazaki</strong></u> Yaohou Fan, Shinichiro Omachi<br>"TAMC: Textual Alignment and Masked Consistency for Open-Vocabulary 3D Scene Understanding"<br><em>Sensors</em>, vol. 24, no. 19, 6166, 2024 <a href="https://doi.org/10.3390/s24196166"><strong>[paper]</strong></a> <strong>IF: 3.4</strong></p>
+      </li>
+      <li>
+        <p><a href="https://researchmap.jp/read0112297?lang=en">Hiroshi Hoshijima</a>, <u><strong>Tomo Miyazaki</strong></u>, Yuto Mitsui, Shinichiro Omachi, <a href="https://researchmap.jp/123412341234">Masanori Yamauchi</a>, <a href="https://researchmap.jp/read0138550">Kentaro Mizuta</a><br>"Machine learning-based identification of the risk factors for postoperative nausea and vomiting in adults"<br><em>PLOS ONE</em>, vol. 19, pp.1-15, 2024 <a href="https://doi.org/10.1371/journal.pone.0308755"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p><a href="https://iwa-shi.github.io/">Shoma Iwai</a>, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Semantically-Guided Image Compression for Enhanced Perceptual Quality at Extremely Low Bitrates"<br><em>IEEE Access</em>, vol. 12, pp.100057-100072, 2024 <a href="https://doi.org/10.1109/ACCESS.2024.3430322"><strong>[paper]</strong></a> <strong>IF: 3.4</strong></p>
+      </li>
+      <li>
+        <p><a href="https://hyongsong.work/">Yongsong Huang</a>, <u><strong>Tomo Miyazaki</strong></u>, <a href="https://xliulab.mgh.harvard.edu/xiaofeng/">Xiaofeng Liu</a>, Kaiyuan Jiang, Zhengmi Tang, Shinichiro Omachi<br>"Learn From Orientation Prior for Radiograph Super-Resolution: Orientation Operator Transformer"<br><em>Computer Methods and Programs in Biomedicine</em>, pp.108000, 2024 <a href="https://doi.org/10.1016/j.cmpb.2023.108000"><strong>[paper]</strong></a> <strong>IF: 6.1</strong></p>
+      </li>
+      <li>
+        <p>Takuru Ishikawa, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Japanese historical character recognition by focusing on character parts"<br><em>Pattern Recognition</em>, vol. 148, pp.110181, 2024 <a href="https://doi.org/10.1016/j.patcog.2023.110181"><strong>[paper]</strong></a> <strong>IF: 8.518</strong></p>
+      </li>
+      <li>
+        <p>Zhengmi Tang, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"A Scene-Text Synthesis Engine Achieved Through Learning from Decomposed Real-World Data,"<br><em>IEEE Transactions on Image Processing</em>, vol. 32, pp.5837-5851, 2023 <a href="https://doi.org/10.1109/TIP.2023.3326685"><strong>[paper]</strong></a> <strong>IF: 10.6</strong></p>
+      </li>
+      <li>
+        <p>Akane Shoda, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"JPEG Image Enhancement with Pre-Processing of Color Reduction and Smoothing"<br><em>Sensors</em>, vol. 23, no.21, 8861, 2023 <a href="https://doi.org/10.3390/s23218861"><strong>[paper]</strong></a> <strong>IF: 3.9</strong></p>
+      </li>
+      <li>
+        <p>Kohei Kageyama, <u><strong>Tomo Miyazaki</strong></u>, <a href="https://researchmap.jp/read0055274">Yoshihiro Sugaya</a>, Shinichiro Omachi<br>"Collaborative Indoor Positioning by Localization Comparison at an Encounter Position"<br><em>Applied Science</em>, vol. 13, no. 12, 6962, 2023 <a href="https://doi.org/10.3390/app13126962"><strong>[paper]</strong></a> <strong>IF: 2.838</strong></p>
+      </li>
+      <li>
+        <p>Shohei Uchigasaki, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Deep Image Compression Using Scene Text Quality Assessment"<br><em>Pattern Recognition</em>, vol. 142, pp.109696, 2023 <a href="https://arxiv.org/abs/2305.11373"><strong>[preprint]</strong></a> <a href="https://doi.org/10.1016/j.patcog.2023.109696"><strong>[paper]</strong></a> <strong>IF: 8.518</strong></p>
+      </li>
+      <li>
+        <p><a href="https://researchmap.jp/myoshino">Masao Yoshino</a>, <a href="https://takashy57.wixsite.com/takashy57">Takashi Iida</a>, <a href="https://mzks.dev/">Keita Mizukoshi</a>, <u><strong>Tomo Miyazaki</strong></u>, <a href="https://researchmap.jp/kamadakei">Kei Kamada</a>, <a href="https://researchmap.jp/kjkim72">kyoung Jin Kim</a>, <a href="https://researchmap.jp/akria_yoshikawa">Akira Yoshikawa</a><br>"Comparative Pulse Shape Discrimination Study for Ca(Br, I)2 Scintillators Using Machine Learning and Conventional Methods"<br><em>Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment</em>, vol. 1045, pp. 167626, 2023 <a href="https://doi.org/10.1016/j.nima.2022.167626"><strong>[paper]</strong></a> <strong>IF: 1.335</strong></p>
+      </li>
+      <li>
+        <p>Taku Suzuki, Daisuke Sato, Yoshihiro Sugaya, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Important Region Estimation Using Image Captioning"<br><em>IEEE Access</em>, vol. 10, pp.105546-105555, 2022 <a href="https://doi.org/10.1109/ACCESS.2022.3211260"><strong>[paper]</strong></a> <strong>IF: 3.476</strong></p>
+      </li>
+      <li>
+        <p>Kota Oodaira, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Importance Estimation for Scene Texts Using Visual Features"<br><em>Interdisciplinary Information Sciences</em>, Volume 28, Issue 1, pp.15-23, 2022 <a href="https://doi.org/10.4036/iis.2022.a.06"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Shuya Sano, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Naohiro Sekiguchi, Shinichiro Omachi<br>"Mackerel Fat Content Estimation using RGB and Depth Images"<br><em>IEEE Access</em>, vol.9, pp.164060-164069, 2021 <a href="https://doi.org/10.1109/ACCESS.2021.3134260"><strong>[paper]</strong></a> <strong>IF: 3.367</strong></p>
+      </li>
+      <li>
+        <p>Zhengmi Tang, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Stroke-Based Scene Text Erasing Using Synthetic Data for Training"<br><em>IEEE Transactions on Image Processing</em>, vol.30, pp.9306-9320, 2021 <a href="https://doi.org/10.1109/TIP.2021.3125260"><strong>[paper]</strong></a> <strong>IF: 10.856</strong></p>
+      </li>
+      <li>
+        <p>Junpei Masuho, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, <a href="https://researchmap.jp/read0055275">Masako Omachi</a> and Shinichiro Omachi<br>"A Framework for Estimating Gaze Point Information for Location-Based Services"<br><em>IEEE Transactions on Vehicular Technology</em>, vol.70, no.9, pp.8468-8477, 2021 <a href="https://doi.org/10.1109/TVT.2021.3101932"><strong>[paper]</strong></a> <strong>IF: 5.978</strong></p>
+      </li>
+      <li>
+        <p>Sho Ishida, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Graph Neural Networks with Multiple Feature Extraction Paths for Chemical Property Estimation"<br><em>Molecules</em>, vol.26, no.11, 3125, 2021 <a href="https://doi.org/10.3390/molecules26113125"><strong>[paper]</strong></a> <strong>IF: 4.411</strong></p>
+      </li>
+      <li>
+        <p>
+          Huy Manh Nguyen, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Multiple Visual-Semantic Embedding for Video Retrieval from Query
+          Sentence"<br><em>Applied Sciences</em>, vol.11, no.7, 3214, 2021 <a href="https://doi.org/10.3390/app11073214"><strong>[paper]</strong></a> <strong>IF: 2.679</strong>
+        </p>
+      </li>
+      <li>
+        <p>Yoshito Nagaoka, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Text Detection Using Multi-Stage Region Proposal Network Sensitive to Text Scale"<br><em>Sensors</em>, vol.21, no.4, 1232, 2021 <a href="https://doi.org/10.3390/s21041232"><strong>[paper]</strong></a> <strong>IF: 3.576</strong></p>
+      </li>
+      <li>
+        <p>Antoine Chauvet, Yoshihiro Sugaya, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Optical Flow-Based Fast Motion Parameters Estimation for Affine Motion Compensation"<br><em>Applied Sciences</em>, vol.10, no.2, 2020 <a href="https://doi.org/10.3390/app10020729"><strong>[paper]</strong></a> <strong>IF: 2.679</strong></p>
+      </li>
+      <li>
+        <p>Kazuya Ogasawara, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Object-Based Video Coding by Visual Saliency and Temporal Correlation"<br><em>IEEE Transactions on Emerging Topics in Computing (TETC)</em>, Volume 8, Issue 1, pp.168-178, 2020 <a href="https://doi.org/10.1109/TETC.2017.2695640"><strong>[paper]</strong></a> <strong>IF: 7.691</strong></p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Tatsunori Tsuchiya, Yoshihiro Sugaya, Shinichiro Omachi, <a href="http://www.m.cs.osakafu-u.ac.jp/~masa/index-e_old.shtml">Masakazu Iwamura</a>, <a href="http://human.ait.kyushu-u.ac.jp/~uchida/index-e.html">Seiichi Uchida</a>, <a href="http://www.m.cs.osakafu-u.ac.jp/~kise/index_e.html">Koichi Kise</a><br>"Automatic Generation of Typographic Font from a Small Font Subset"<br><em>IEEE Computer Graphics and Applications</em>, vol.40, issue 1, pp.99-111, 2020 <a href="https://doi.org/10.1109/MCG.2019.2931431"><strong>[paper]</strong></a> <strong>IF: 2.088</strong></p>
+      </li>
+      <li>
+        <p>Antoine Chauvet, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Fast Image Quality Enhancement for HEVC by Post Filtering using Shallow Neural Networks"<br><em>IIEEJ Transactions on Image Electronics and Visual Computing</em>, vol.7, no.1, p.2-12, 2019 <a href="https://doi.org/10.11371/tievciieej.7.1_2"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Yoshito Nagaoka, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Automatic Mackerel Sorting Machine using Global and Local Features"<br><em>IEEE Access</em>, vol. 7, pp. 63767-63777, 2019 <a href="https://doi.org/10.1109/ACCESS.2019.2917554"><strong>[paper]</strong></a> <a href="https://github.com/yoyoyo-yo/glcc-frcn.pytorch"><strong>[code]</strong></a> <strong>IF: 3.367</strong></p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Structural Data Recognition with Graph Model Boosting"<br><em>IEEE Access</em>, vol.6, pp.63606-63618, 2018 <a href="https://doi.org/10.1109/ACCESS.2018.2876860"><strong>[paper]</strong></a> <strong>IF: 3.367</strong></p>
+      </li>
+      <li>
+        <p>Shun Chiba, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Activity Recognition Using Gazed Text and Viewpoint Information for User Support Systems"<br><em>Journal of Sensor and Actuator Networks</em>, Volume 7, Issue 3, p.31, 2018 <a href="https://doi.org/10.3390/jsan7030031"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Airi Kitasato, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Automatic Discrimination between Scomber japonicus and Scomber australasicus by Geometric and Texture Features"<br><em>Fishes</em>, Volume 3, Issue 3, p.26, 2018 <a href="https://doi.org/10.3390/fishes3030026"><strong>[paper]</strong></a> <strong>IF: 2.385</strong></p>
+      </li>
+      <li>
+        <p>Yosuke Nozue, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Efficient Coding for Video Including Text Using Image Generation"<br><em>Journal of Information Processing</em>, vol.24, no.2, pp.330-338, 2016 <a href="https://doi.org/10.2197/ipsjjip.24.330"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Representative Graph Generation for Graph-Based Character Recognition"<br><em>The Journal of the Institute of Image Electronics Engineers of Japan</em>, vol.40, no.3, pp.439-447, 2011 <a href="https://doi.org/10.11371/iieej.40.439"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>
+          菅谷 至寛, 坂井 清士郎, <u><strong>宮崎 智</strong></u>, 大町 真一郎<br>"環境中文字認識を利用した情報提供アプリケーションのための
+          ウェアラブルシステムの開発"<br>画像電子学誌 第48巻 第2号, pp.248-257, 2019 <a href="https://doi.org/10.11371/iieej.48.248"><strong>[paper]</strong></a>
+        </p>
+      </li>
+      <li>
+        <p>川村 思織, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"補助線を用いた情景画像からの高精度文字領域抽出"<br>画像電子学会誌, vol.45, no.1, pp.62-70, 2016 <a href="https://doi.org/10.11371/iieej.45.62"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p><u><strong>宮崎 智</strong></u>, 大町 真一郎, 阿曽 弘具<br>"重み付き最小共通スーパーグラフを用いたシルエット画像認識"<br>画像電子学会誌, vol.38, no.5, pp.640-647, 2009 <a href="https://doi.org/10.11371/iieej.38.640"><strong>[paper]</strong></a></p>
+      </li>
+    </ol>
+    <h1 id="international-conference-refereed"><a class="anchor" aria-hidden="true" tabindex="-1" href="#international-conference-refereed"><span class="octicon octicon-link"></span></a>International Conference (Refereed)</h1>
+    <ol reversed>
+      <li>
+        <p>Taiga Gonçalves, Yongsong Huang, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi, "Improving Adversarial Robustness via Activation Amplification and Attenuation"<br>Computer Vision – ECCV 2026, vol. 17036, 2026 <a href="https://doi.org/10.1109/ICASSP55912.2026.11464068"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Yongsong Huang, Tzu–Hsuan Peng, <u><strong>Tomo Miyazaki</strong></u>, Xiaofeng Liu, Chun-Ting Chou, Ai-Chun Pang, Shinichiro Omachi,<br>"GTFMN: Guided Texture and Feature Modulation Network for Low-Light Image Enhancement and Super-Resolution"<br>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), pp. 1726-1730, 2026 <a href="https://doi.org/10.1109/ICASSP55912.2026.11464068"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Yaohou Fan, <u><strong>Tomo Miyazaki</strong></u>, Zhengmi Tang, Juan Wang, Yongsong Huang, Shinichiro Omachi<br>"Scene Text Reconstructor: A Contextual-Aware Masking Framework for Pre-training Text Detectors"<br>32nd International Conference on Neural Information Processing (ICONIP), pp. 181-195, 2025 <a href="https://doi.org/10.1007/978-981-95-4378-6_13"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Y. Huang; X. Liu; T. Miyazaki; S. Omachi; G. El Fakhri; J. Ouyang<br>"Ablation Study of Diffusion Model with Transformer Backbone for Low-count PET Denoising"<br>IEEE Nuclear Science Symposium (NSS), Medical Imaging Conference (MIC) and Room Temperature Semiconductor Detector Conference (RTSD) <a href="https://doi.org/10.1109/NSS/MIC/RTSD57108.2024.10655179"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p><a href="https://iwa-shi.github.io/">Shoma Iwai</a>, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Controlling Rate, Distortion, and Realism: Towards a Single Comprehensive Neural Image Compression Model"<br>Proceedings of IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2024</p>
+      </li>
+      <li>
+        <p>
+          <a href="https://iwa-shi.github.io/">Shoma Iwai</a>, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, and Shinichiro Omachi<br>"Self Texture Transfer Networks for Low Bitrate Image Compression"<br>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, pp.1901-1905, 2021
+          <a href="https://doi.org/10.1109/CVPRW53098.2021.00214"><strong>[paper]</strong></a>
+        </p>
+      </li>
+      <li>
+        <p>
+          <a href="https://iwa-shi.github.io/">Shoma Iwai</a>, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, and Shinichiro Omachi<br>"Fidelity-Controllable Extreme Image Compression with Generative Adversarial Networks"<br>Proceedings of the 25th International Conference on Pattern Recognition (ICPR 2020), pp.8235-8242, Jaunary 2021.
+          <a href="https://arxiv.org/abs/2008.10314"><strong>[arxiv]</strong></a>
+          <a href="https://github.com/iwa-shi/fidelity_controllable_compression"><strong>[code]</strong></a>
+          <a href="https://doi.org/10.1109/ICPR48806.2021.9412185"><strong>[paper]</strong></a>
+        </p>
+      </li>
+      <li>
+        <p>Xi Huang, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, and Shinichiro Omachi<br>"Super Resolution for Multi Frames with 3D Feature Extraction and RNN Prediction"<br>Proceedings of the 2019 International Symposium on Signal Processing Systems (SSPS 2019), pp.82-86, September 2019. <a href="https://doi.org/10.1145/3364908.3364909"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Yoshito Nagaoka, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Mackerel Classification using Global and Local Features"<br>The 2018 IEEE 23rd International Conference on Emerging Technologies and Factory Automation (ETFA), p.1209-1212, 2018 <a href="https://doi.org/10.1109/ETFA.2018.8502584"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Chisato Sugawara, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Text Retrieval for Japanese Historical Documents by Image Generation"<br>The 4th International Workshop on Historical Document Imaging and Processing (HIP), p.19-24, 2017 <a href="https://doi.org/10.1145/3151509.3151512"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Yoshito Nagaoka, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Text Detection by Faster R-CNN with Multiple Region Proposal Network"<br>International Workshop on Camera Based Document Analysis and Recognition (CBDAR), p.15-20, 2017 <a href="https://doi.org/10.1109/ICDAR.2017.343"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Yoshihiro Sugaya, Kento Takeda, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"A Preliminary Study on Location Estimation without Preparation using Ceiling Signboard"<br>International Conference on Indoor Positioning and Indoor Navigation (IPIN), 179_WIP, 2017</p>
+      </li>
+      <li>
+        <p>Ofusa Kenichiro, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Glyph-Based Data Augmentation for Accurate Kanji Character Recognition"<br>International Conference on Document Analysis and Recognition (ICDAR), p.597-602, 2017 <a href="https://doi.org/10.1109/ICDAR.2017.103"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Tomoya Honto, Yoshihiro Sugaya, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Analysis of Floor Map Image in Information Board for Indoor Navigation"<br>International Conference on Indoor Positioning and Indoor Navigation (IPIN), 144_RP, 2017 <a href="https://doi.org/10.1109/IPIN.2017.8115896"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Kiyoshiro Sakai, Yoshihiro Sugaya, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Development of Wearable System for Translation of Japanese Texts in the Environment"<br>Proceedings of International Workshop on Frontiers of Computer Vison (FCV), OS3-2, 2017</p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Graph Model Boosting for Structural Data Recognition"<br>Proceedings of International conference of Pattern Recognition (ICPR), p.1708-1713, 2016 <a href="http://dx.doi.org/10.1109/ICPR.2016.7899882"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Kento Tonosaki, Yoshihiro Sugaya, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Improvement of Map Matching for Indoor Navigation Exploiting Photo of Information Board"<br>Proceedings of International Conference on Indoor Positioning and Indoor Navigation (IPIN), 219-WIP, 2016</p>
+      </li>
+      <li>
+        <p>Antoine Chauvet, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya Shinichiro Omachi<br>"Adaptive Post Filter for Reducing Block Artifacts in High Efficiency Video Coding"<br>International Conference on Multimedia Systems and Signal Processing, 2016 <a href="http://dx.doi.org/10.1109/ICMSSP.2016.014"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Kento Tonosaki, Yoshihiro Sugaya, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Indoor Localization by Map Matching Using One Image of Information Board"<br>Proceedings of The Eighth International Conferences on Pervasive Patterns and Applications (PATTERNS), pp.22-26, 2016<br><a href="http://www.iaria.org/conferences2016/AwardsPATTERNS16.html"><strong>[<font color="red">Best Paper Award</font>]</strong></a> <a href="http://www.thinkmind.org/index.php?view=article&#x26;articleid=patterns_2016_1_40_70039"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Kazuya Ogasawara, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Object-based Video Coding for Arbitrary Shape by Visual Saliency and Temporal Correlation"<br>Proceedings of The Eighth International Conference on Creative Content Technologies (CONTENT), pp.13-16, 2016<br><a href="http://www.iaria.org/conferences2016/AwardsCONTENT16.html"><strong>[<font color="red">Best Paper Award</font>]</strong></a> <a href="http://www.thinkmind.org/index.php?view=article&#x26;articleid=content_2016_1_30_60053"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Airi Kitasato, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Discrimination of Scomber Japonicus and Scomber Australasicus by Dorsal Fin Length and Fork Length"<br>Proceedings of The 22nd Korea-Japan joint Workshop on Frontiers of Computer Vision (FCV), pp.338-341, 2016</p>
+      </li>
+      <li>
+        <p>Shuhei Toba, Hirotaka Kudo, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Ultra-low Resolution Character Recognition System with Pruning Mutual Subspace Method"<br>Proceedings of International Conference on Consumer Electronics - Taiwan (ICCE-TW), pp.284-285, 2015 <a href="http://dx.doi.org/10.1109/ICCE-TW.2015.7216900"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p>Shun Chiba, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Estimation of Gazing Points in Environment Using Eye Tracker and Omnidirectional Camera"<br>Proceedings of 2015 International Conference on Consumer Electronics - Taiwan (ICCE-TW), pp.47-48, 2015 <a href="http://dx.doi.org/10.1109/ICCE-TW.2015.7217003"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Finding Stroke Parts for Rough Text Detection in Scene Images with Random Forest"<br>Proceedings of Joint Conference of IWAIT and IFMIA, 2015</p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Fast Method for Extracting Representative Graph from Decorative Character Images"<br>Proceedings of IEEE International Conference on Network Infrastructures and Digital Content (IEEE IC-NIDC), pp.219-223, 2010 <a href="http://dx.doi.org/10.1109/ICNIDC.2010.5657776"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi, Hirotomo Aso<br>"Extraction of Representative Structure of Decorative Character Images"<br>Proceedings of the Chinese Conference on Pattern Recognition (CCPR) and the First CJK Joint Workshop on Pattern Recognition (CJKPR), vol.2, pp.944-948, 2009 <a href="http://dx.doi.org/10.1109/CCPR.2009.5343952"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi, Hirotomo Aso<br>"Extraction of Structure of Silhouette Images by Weighted Minimum Common Supergraph"<br>Proceedings of the Second Korea-Japan Joint Workshop on Pattern Recognition (KJPR), pp.57-61, 2007</p>
+      </li>
+    </ol>
+    <h1 id="international-conference-non-refereed"><a class="anchor" aria-hidden="true" tabindex="-1" href="#international-conference-non-refereed"><span class="octicon octicon-link"></span></a>International Conference (Non-refereed)</h1>
+    <ol reversed>
+      <li>
+        <p>Kyeongmin Park, Tomo Miyazaki and Shinichiro Omachi<br>"Reverse ISP with Deep Functional Ensembles: Upscaling RGB to High-Bit RAW"<br>International Workshops on Emerging ICT, 2025</p>
+      </li>
+      <li>
+        <p>Juan Wang, Yasutomo Kawanishi, Tomo Miyazaki, Zhijie Wang and Shinichiro Omachi<br>"Cross-Frame Consistency: Class-Agnostic Segmentation Without Manual Labels"<br>International Workshops on Emerging ICT, 2025</p>
+      </li>
+      <li>
+        <p>Rihito Abiko, Tomo Miyazaki, Shinichiro Omachi and Yasuhisa Fujii<br>"Readability Evaluation for Noise-Affected Scene Text and Natural Images"<br>International Workshops on Emerging ICT, 2025</p>
+      </li>
+      <li>
+        <p>Taiga Goncalves, Tomo Miyazaki and Shinichiro Omachi<br>"Can Differentiable Approximations Mitigate Gradient Obfuscation in k-WTA?"<br>International Workshops on Emerging ICT, 2025</p>
+      </li>
+      <li>
+        <p><a href="https://iwa-shi.github.io/">Shoma Iwai</a>, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, and Shinichiro Omachi<br>"Two-Stage Training for High-Fidelity Image Compression with Generative Adversarial Networks"<br>International Workshops on Emerging ICT, 2020 (Oral)</p>
+      </li>
+      <li>
+        <p>Kyoko Maeda, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Investigation of Convolutional Neural Network Structure for Low Resolution Character Recognition"<br>International Workshop on Emerging ICT, 2016</p>
+      </li>
+      <li>
+        <p>Kota Oodaira, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Detection of a Key String from Scene Images Using Saliency"<br>International Workshop on Emerging ICT, 2016</p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Rough Detection of Text in Scene Images by Finding Stroke Parts"<br>Proceedings of the International Workshop on Electronics and Communications, Oral Session 4, 2014</p>
+      </li>
+      <li>
+        <p>Jian Wang, Hiroya Saito, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Automatic Synthesis of Character Pattern Using Patch Transform"<br>Proceedings of the International Workshop on Electronics and Communications, Oral Session 1, 2014</p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Extracting Representative Graph of Decorative Character Images by Random Method"<br>Proceedings of the Third Student Organizing International Mini-Conference on Information Electronics Systems, pp.67–68, 2010</p>
+      </li>
+      <li>
+        <p>
+          <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>“Iterative Extraction of Representative Graph Using
+          Common Features from Decorative Character Images,”<br>Proceedings of the Second Student Organizing International Mini-Conference on Information Electronics Systems,
+          pp.85–86, 2009
+        </p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi, Hirotomo Aso<br>"Structure Extraction from Silhouette Images by Weighted Minimum Common Supergraph"<br>Proceedings of the First Student Organizing International Mini-Conference on Information Electronics Systems, pp.75–76, 2008</p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi, Hirotomo Aso<br>"Silhouette Image Recognition"<br>Proceedings of the Third Korea-Japan Joint Workshop on Pattern Recognition, pp.13–14, 2008.</p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi, Hirotomo Aso<br>"Extraction of Structure of Shapes Using Weighted Minimum Common Supergraph"<br>Proceedings of the China-Korea-Japan Graduates Workshop on Electronic Information, pp.49–50, 2008</p>
+      </li>
+    </ol>
+    <h1 id="domestic-non-refereed"><a class="anchor" aria-hidden="true" tabindex="-1" href="#domestic-non-refereed"><span class="octicon octicon-link"></span></a>Domestic (Non-refereed)</h1>
+    <ol reversed>
+      <li>
+        <p>Taiga Goncalves, Yongsong Huang, Tomo Miyazaki, Shinichiro Omachi<br>"Parameter-Efficient Activation Scaling for Adversarial Robustness"<br>第29回 画像の認識・理解シンポジウム, OS1D-02, 2026 <a href="https://miru-committee.github.io/miru2026/author/award/"><strong>[<font color="red">MIRU学生奨励賞</font>]</strong></a></p>
+      </li>
+      <li>
+        <p>Changpei Zha, Kai Xu, Tomo Miyazaki, Shinichiro Omachi<br>"Cross-Domain Distillation for Visual Recognition from JPEG MCU Byte Chunks"<br>第29回 画像の認識・理解シンポジウム, IS2-042, 2026</p>
+      </li>
+      <li>
+        <p>Yaohou Fan, Qingzhong Wang, Yongsong Huang, Junyi Liu, Tomo Miyazaki, Shinichiro Omachi<br>"POCA: Pareto-Optimal Curriculum Alignment for Visual Text Generation"<br>第29回 画像の認識・理解シンポジウム, IT3A-06, 2026 <strong>[<font color="red">Invited</font>]</strong></p>
+      </li>
+      <li>
+        <p>Dongming Yu, Tomo Miyazaki, <a href="https://isas.iar.kit.edu/Staff_Hanebeck.php">Uwe Hanebeck</a>, Shinichiro Omachi<br>"Local Isometry-Invariant Distribution Features with Superellipse Proposal Refinement for 4D Radar 3D Object Detection"<br>第29回 画像の認識・理解シンポジウム, IS3-044, 2026</p>
+      </li>
+      <li>
+        <p>Jang Junyoung, 宮崎智, 大町真一郎<br>"Test-Time Fine-Tuning 型画像圧縮における Multi-Teacher Open-Set SVD-LoRA 初期値の検討"<br>第29回 画像の認識・理解シンポジウム, IS1-097, 2026</p>
+      </li>
+      <li>
+        <p>田中紀羽, 宮崎智, 大町真一郎<br>"特徴量損失及び天候判別器を用いた悪天候画像中の物体検出"<br>第29回 画像の認識・理解シンポジウム, IS1-114, 2026</p>
+      </li>
+      <li>
+        <p>米津啓大, 宮崎智, 大町真一郎<br>"物体検出の学習有用性に基づく生成画像フィルタリングを用 いた合成データ拡張パイプライン"<br>第29回 画像の認識・理解シンポジウム, IS2-189, 2026</p>
+      </li>
+      <li>
+        <p>佐野修弥, 宮崎智, 大町真一郎<br>"自動運転における致命的な予測ミスを抑制する加速・減速特徴量分離機構"<br>第29回 画像の認識・理解シンポジウム, IS2-229, 2026</p>
+      </li>
+      <li>
+        <p>徳差聖, 宮崎智, 大町真一郎<br>"多様な学習型画像圧縮モデルに適用可能な中間特徴変換モジュール"<br>第29回 画像の認識・理解シンポジウム, IS3-048, 2026</p>
+      </li>
+      <li>
+        <p>内田 凜太郎, 宮崎 智, 大町 真一郎<br>"コンテンツに依存しないフォントのスタイル類似度評価"<br>第29回 画像の認識・理解シンポジウム, IS3-072, 2026</p>
+      </li>
+      <li>
+        <p>谷内寛人, 黄永松, 宮崎智, 大町真一郎<br>"I2V-WOI: エッジ由来Semantic Strokeを用いたTask-Aware赤外線ー可視光変換学習"<br>第29回 画像の認識・理解シンポジウム, IS3-115, 2026</p>
+      </li>
+      <li>
+        <p>Taiga Goncalves, Tomo Miyazaki, Shinichiro Omachi<br>"Cross-Domain Multi-Targeted Adversarial Attacks by Learning Spatial Features"<br>第28回 画像の認識・理解シンポジウム, OS3A-01, 2025 <a href="https://cvim.ipsj.or.jp/MIRU2025/award.html#MIRU_Audience_Awards"><strong>[<font color="red">MIRUオーディエンス賞</font>]</strong></a>　<a href="https://cvim.ipsj.or.jp/MIRU2025/award.html#MIRU_Student_Encouragement_Awards"><strong>[<font color="red">MIRU学生奨励賞</font>]</strong></a></p>
+      </li>
+      <li>
+        <p>安孫子理人, 宮崎智, 大町真一郎, 藤井康寿<br>"シーンテキスト画像の可読性評価データセットの構築"<br>第28回 画像の認識・理解シンポジウム, IS1-033, 2025</p>
+      </li>
+      <li>
+        <p>石川健志, 宮崎智, 大町真一郎<br>"拡散モデルによる汎用的で大規模な改竄シーンテキストデータセット"<br>第28回 画像の認識・理解シンポジウム, IS1-034, 2025</p>
+      </li>
+      <li>
+        <p>米津啓大, 宮崎智, 大町真一郎<br>"物体検出における合成画像データ拡張手法と学習効果の検証"<br>第28回 画像の認識・理解シンポジウム, IS1-128, 2025</p>
+      </li>
+      <li>
+        <p>佐野修弥, 宮崎智, 大町真一郎<br>"特徴量の特性と交通ルールを考慮した進路予測モデル"<br>第28回 画像の認識・理解シンポジウム, IS1-152, 2025</p>
+      </li>
+      <li>
+        <p>下沢陽大, 宮崎智, 大町方子, 大町真一郎<br>"セグメンテーションの併用による群衆カウント"<br>第28回 画像の認識・理解シンポジウム, IS2-042, 2025</p>
+      </li>
+      <li>
+        <p>尾崎瞬, 宮崎智, 大町真一郎, 藤井康寿<br>"擬似要約データセットを用いた短文テキストクエリによる動画要約"<br>第28回 画像の認識・理解シンポジウム, IS2-092, 2025</p>
+      </li>
+      <li>
+        <p>髙橋翔, 宮崎智, 大町真一郎<br>"複数解像度の画像入力によるスケーラブルな異常検知手法"<br>第28回 画像の認識・理解シンポジウム, IS2-154, 2025</p>
+      </li>
+      <li>
+        <p>谷口義尚, 宮崎智, 黄永松, 大町真一郎<br>"知識駆動マルチモーダル AI による環境材料 物性予測"<br>第28回 画像の認識・理解シンポジウム, IS2-163, 2025</p>
+      </li>
+      <li>
+        <p>Juan Wang, Yasutomo Kawanishi, Tomo Miyazaki, ZhiJie Wang, Shinichiro Omachi<br>"Class-Agnostic 3D Segmentation without Manual Labels by 2D Mask Tracking"<br>第28回 画像の認識・理解シンポジウム, IS2-183, 2025</p>
+      </li>
+      <li>
+        <p>Dongming Yu, Tomo Miyazaki, Shinichiro Omachi<br>"LINeR: Local-Invariant Neighborhood Representations for 3D Object Detection with 4D Radar"<br>第28回 画像の認識・理解シンポジウム, IS3-155, 2025</p>
+      </li>
+      <li>
+        <p>岩井翔真, 宮崎智, 大町真一郎<br>"画像圧縮におけるVQGAN活用のための双条件付き学習"<br>第27回 画像の認識・理解シンポジウム, OS-2C-03, 2024 <a href="https://miru-committee.github.io/miru2024/author/award/"><strong>[<font color="red">MIRU学生奨励賞</font>]</strong></a></p>
+      </li>
+      <li>
+        <p>高野寛己, 高久悠杜, 太田晋一 (宮城県産業技術総合センター), 宮崎智, 大町真一郎<br>"生成画像を用いた工業画像マルチクラス分類と異常検知アルゴリズム性能との比較検証"<br>第27回 画像の認識・理解シンポジウム, IS-2-034, 2024 <a href="https://miru-committee.github.io/miru2024/author/award/"><strong>[<font color="red">MIRUインタラクティブ発表賞</font>]</strong></a></p>
+      </li>
+      <li>
+        <p>Taiga Goncalves, Tomo Miyazaki, Shinichiro Omachi<br>"Domain Generalizable Multi-Targeted Adversarial Attack using Dynamic Loss Weighting"<br>第27回 画像の認識・理解シンポジウム, IS-1-075, 2024 <a href="https://miru-committee.github.io/miru2024/author/award/"><strong>[<font color="red">MIRUインタラクティブ発表賞</font>]</strong></a></p>
+      </li>
+      <li>
+        <p>石川健志, 宮崎智, 大町真一郎<br>"Deepfake text検出：生成AIによるテキスト編集の検出手法とデータセットの開発"<br>第27回 画像の認識・理解シンポジウム, IS-1-031, 2024</p>
+      </li>
+      <li>
+        <p>安孫子理人, 宮崎智, 大町真一郎 (東北大), 藤井康寿 (Google DeepMind)<br>"品質評価モデルと拡散過程を用いた情景画像中テキストの可読性評価"<br>第27回 画像の認識・理解シンポジウム, IS-1-041, 2024</p>
+      </li>
+      <li>
+        <p>高橋翔, 宮崎智, 大町真一郎<br>"インスタンスセグメンテーションを用いた複雑性除去による異常検知手法"<br>第27回 画像の認識・理解シンポジウム, IS-1-089, 2024</p>
+      </li>
+      <li>
+        <p>
+          尾崎瞬, 宮崎智, 大町真一郎, 藤井康寿 (Google DeepMind)
+          "フレームのキャプショニングを用いた動画要約学習"<br>第27回 画像の認識・理解シンポジウム, IS-1-107, 2024
+        </p>
+      </li>
+      <li>
+        <p>Juan Wang, ZhiJie Wang (RIKEN AIP), Tomo Miyazaki, Shinichiro Omachi (Tohoku Univ.)<br>"Improved Open-Vocabulary 3D Scene Understanding via Masked Feature Alignment"<br>第27回 画像の認識・理解シンポジウム, IS-1-020, 2024</p>
+      </li>
+      <li>
+        <p>東桔也, 宮崎智, 大町真一郎<br>"連合学習の通信量を削減するためのEnergyスコアを利用した知識蒸留手法の検討"<br>電子情報通信学会総合大会学生ポスターセッション, 2024 <strong>[<font color="red">優秀ポスター賞</font>]</strong></p>
+      </li>
+      <li>
+        <p>岩井翔真, 宮崎智, 大町真一郎<br>"学習済みVQGANを活用した深層画像符号化手法の検討"<br>画像符号化シンポジウム/映像メディア処理シンポジウム（PCSJ/IMPS), 2023 <strong>[<a href="https://www.pcsj-imps.org/archive/2023awards.html"><font color="red">ベストポスター賞</font></a>]</strong></p>
+      </li>
+      <li>
+        <p>高野寛己(宮城県産業技術総合センター), 太田晋一 (宮城県産業技術総合センター), 宮崎智, 大町真一郎<br>"不整列データセットを用いた異常検知アルゴリズムの性能検証"<br>第26回 画像の認識・理解シンポジウム, IS1-42, 2023</p>
+      </li>
+      <li>
+        <p>阿部楓也, 岩井翔真, 宮崎智, 大町真一郎<br>"生成画像を利用した少数データくずし字認識に関する検討"<br>第26回 画像の認識・理解シンポジウム, IS1-66, 2023</p>
+      </li>
+      <li>
+        <p>木下純哉, 宮崎智, 大町真一郎<br>"パーツプロトタイプを用いたくずし字認識に関する検討"<br>第26回 画像の認識・理解シンポジウム, IS1-91, 2023</p>
+      </li>
+      <li>
+        <p>岩井翔真, 宮崎智, 大町真一郎<br>"GANを使ったマルチレート画像符号化モデルのための学習戦略の検討"<br>第26回 画像の認識・理解シンポジウム, IS2-63, 2023</p>
+      </li>
+      <li>
+        <p>三ツ井悠翔，宮崎智，大町真一郎<br>"Masked Image Modeling を利用した情景画像中のテキスト認識"<br>言語処理学会第29 回年次大会(NLP2023), pp.2340-2343, 2023</p>
+      </li>
+      <li>
+        <p>恩田 浩志, 宮崎 智, 大町 真一郎<br>"説明文からのテキスト領域を含む画像の生成に関する検討"<br>第25回 画像の認識・理解シンポジウム, IS1-58, 2022</p>
+      </li>
+      <li>
+        <p>谷本 衡哉, 大町 真一郎, 宮崎 智<br>"U-Netを用いた電子部品画像からの配線検出"<br>第25回 画像の認識・理解シンポジウム, IS1-71, 2022</p>
+      </li>
+      <li>
+        <p>石川 太繰, 宮崎 智, 大町 真一郎<br>"古典籍中の少数サンプル文字種認識のための文字部位認識"<br>第25回 画像の認識・理解シンポジウム, IS2-68, 2022</p>
+      </li>
+      <li>
+        <p>
+          宇川 慧, 宮崎 智, 大町 真一郎
+          "物体のテクスチャに注目したGANによる熱赤外線画像着色手法の検討"<br>第25回 画像の認識・理解シンポジウム, IS3-52, 2022
+        </p>
+      </li>
+      <li>
+        <p>阿部 楓也, 岩井 翔真, 宮崎 智, 大町 真一郎<br>"少数くずし字データ補強のための画像生成に関する検討"<br>第25回 画像の認識・理解シンポジウム, IS3-53, 2022</p>
+      </li>
+      <li>
+        <p>岩井 翔真, 宮崎 智, 大町 真一郎<br>GANを使った画像符号化における識別器に関する検討<br>第25回 画像の認識・理解シンポジウム, IS3-56, 2022</p>
+      </li>
+      <li>
+        <p>梶原 颯希, 宮崎 智, 大町 真一郎<br>"編集距離に基づいた距離学習による情景画像文字認識結果の修正に関する検討"<br>第25回 画像の認識・理解シンポジウム, IS3-80, 2022</p>
+      </li>
+      <li>
+        <p>内ヶ崎翔平, 菅谷至寛, 宮崎智, 大町真一郎<br>"文字の可読性を考慮した画像の高効率符号化手法の実験的検証"<br>第24回 画像の認識・理解シンポジウム, I21-34, 2021</p>
+      </li>
+      <li>
+        <p>
+          石川太繰, 宮崎智, 菅谷至寛, 大町真一郎
+          "文字部位に着目した古典籍くずし字認識に関する基礎検討"<br>第24回 画像の認識・理解シンポジウム, I31-35, 2021
+        </p>
+      </li>
+      <li>
+        <p>岩井翔真, <u><strong>宮崎智</strong></u>, 菅谷至寛, 大町真一郎<br>"参照型超解像による特徴転移を利用した高品質な画像符号化"<br>第24回 画像の認識・理解シンポジウム, I32-04, 2021</p>
+      </li>
+      <li>
+        <p>Kohei Kageyama, Yoshihiro Sugaya, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Improvement of the Usability for Indoor Navigation Exploiting Images of Information Boards"<br>2021年度電気関係学会東北支部連合大会講演論文集, 2021</p>
+      </li>
+      <li>
+        <p>本田大智, 菅谷至寛, <u><strong>宮崎 智</strong></u>, 大町真一郎<br>"歪みのあるフロアマップ上での慣性センサを用いた位置推定法の検討"<br>2020年度電気関係学会東北支部連合大会講演論文集, S04, 2020</p>
+      </li>
+      <li>
+        <p>西村 遼平, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"ニューラルネットワークを用いた古典籍画像からの文字検出"<br>電子情報通信学会総合大会学生ポスターセッション, 2F17, 2019</p>
+      </li>
+      <li>
+        <p>石田 聖, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"グラフ構造に着目した分子特性の認識"<br>電子情報通信学会総合大会学生ポスターセッション, 2F19, 2019</p>
+      </li>
+      <li>
+        <p>中屋 悠資, 鈴木 海斗, <u><strong>宮崎 智</strong></u>, 大町 真一郎<br>"部首に注目したDeep Leaningによるくずし字の認識を用いた日本古典籍の解析"<br>電子情報通信学会総合大会学生ポスターセッション, XXX, 2019</p>
+      </li>
+      <li>
+        <p>Nguyen Manh Huy, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, and Shinichiro Omachi<br>"Joint Video and Language Understanding with Visual-Semantic Embedding"<br>2019年度電気関係学会東北支部連合大会講演論文集, 1H10, 2019<br><a href="http://www.ecei.tohoku.ac.jp/ieee-sendai/event/awards2019.pdf"><strong>[<font color="red">The Best Paper Prize</font>]</strong></a></p>
+      </li>
+      <li>
+        <p>増保純平, <u><strong>宮崎 智</strong></u>, 菅谷至寛, 大町真一郎<br>"ウェアラブルセンサと固定カメラを用いたユーザの注目位置推定"<br>2019年度電気関係学会東北支部連合大会講演論文集, 1F15, 2019</p>
+      </li>
+      <li>
+        <p>小泉翔太, 菅谷至寛, <u><strong>宮崎 智</strong></u>, 大町真一郎<br>"略地図画像からの道路領域抽出手法の検討"<br>2019年度電気関係学会東北支部連合大会講演論文集, 1F12, 2019</p>
+      </li>
+      <li>
+        <p>竹村貴文, 菅谷至寛, <u><strong>宮崎 智</strong></u>, 大町真一郎<br>"屋内撮影画像中の案内板までの実距離推定手法の検討"<br>2019年度電気関係学会東北支部連合大会講演論文集, 1F11, 2019</p>
+      </li>
+      <li>
+        <p>桑野拓朗, 菅谷至寛, <u><strong>宮崎 智</strong></u>, 大町真一郎<br>"画像生成を取り入れた適応的符号化に関する検討"<br>2019年度電気関係学会東北支部連合大会講演論文集, 1F08, 2019</p>
+      </li>
+      <li>
+        <p>長崎 大, <u><strong>宮崎 智</strong></u>, 菅谷至寛, 大町真一郎<br>"超解像ネットワークを利用した画像符号化手法の検討"<br>2019年度電気関係学会東北支部連合大会講演論文集, 1F07, 2019<br><a href="https://www.ieice.org/tohoku/award/images/2019awards.pdf"><strong>[<font color="red">学生優秀論文賞</font>]</strong></a></p>
+      </li>
+      <li>
+        <p>黄 希, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"Multi-Frame Super Resolution Using 3D Convolution and RNN Prediction"<br>平成30年度電気関係学会東北支部連合大会講演論文集, 2F12, 2018<br><a href="http://www.ecei.tohoku.ac.jp/ieee-sendai/event/awards2018.pdf"><strong>[<font color="red">The Encouragement Prize</font>]</strong></a></p>
+      </li>
+      <li>
+        <p>桑野 拓朗, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"超解像を用いた動画像符号化に関する検討"<br>平成30年度電気関係学会東北支部連合大会講演論文集, 1D14, 2018</p>
+      </li>
+      <li>
+        <p>増保 純平, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"監視カメラを活用したユーザの実世界位置の推定"<br>平成30年度電気関係学会東北支部連合大会講演論文集, 1I05, 2018</p>
+      </li>
+      <li>
+        <p>竹村 貴文, 菅谷 至寛, <u><strong>宮崎 智</strong></u>, 大町 真一郎<br>"天吊り案内板を用いた屋内ナビゲーション手法の検討"<br>平成30年度電気関係学会東北支部連合大会講演論文集, 2A07, 2018</p>
+      </li>
+      <li>
+        <p>佐藤 大亮, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"Determining Important Objects in Scene Image Using Neural Networks"<br>平成29年度電気関係学会東北支部連合大会講演論文集, 2B12, 2017<br><a href="http://www.ecei.tohoku.ac.jp/ieee-sendai/event/2017.html"><strong>[<font color="red">The Encouragement Prize</font>]</strong></a></p>
+      </li>
+      <li>
+        <p>八重樫 日菜子, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"スパースコーディングを用いた動画像符号化に関する検討"<br>電子情報通信学会総合大会学生ポスターセッション, ISS-SP-200, 2017</p>
+      </li>
+      <li>
+        <p>大平 康太, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"重要度を考慮した情景画像中における文字情報抽出"<br>電子情報通信学会総合大会学生ポスターセッション, ISS-SP-199, 2017</p>
+      </li>
+      <li>
+        <p>坂井 清士郎, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"文字認識を利用した環境中の日本語英字翻訳を行うウェアラブルシステムの開発"<br>平成28年度電気関係学会東北支部連合大会講演論文集, 2G04, 2016</p>
+      </li>
+      <li>
+        <p>Kyoko Maeda, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Low Resolution Character Recognition Using Convolutional Neural Networks"<br>平成28年度電気関係学会東北支部連合大会講演論文集, 1A04, 2016</p>
+      </li>
+      <li>
+        <p>Kenta Takeda, Yoshihiro Sugaya, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Signboard Extraction and Recognition in Subway Station Premises"<br>平成28年度電気関係学会東北支部連合大会講演論文集, 1A03, 2016</p>
+      </li>
+      <li>
+        <p>井上 慶祐, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"スパースコーディングを用いたテキストを含む画像符号化に関する検討"<br>電子情報通信学会技術研究報告, IE2016-36, vol.116, no.119, pp.5-10, 2016</p>
+      </li>
+      <li>
+        <p>景山 竣, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"パーツの生成による少数サンプルからのフォント生成"<br>画像の認識・理解シンポジウム (MIRU), PS3-08, 2016</p>
+      </li>
+      <li>
+        <p>大平 康太, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"顕著性を利用した情景画像からの重要な文字列の検出"<br>画像の認識・理解シンポジウム (MIRU), PS3-42, 2016</p>
+      </li>
+      <li>
+        <p>Toshiaki Sakai, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Graph Learning with Quadratic Programming in Consideration of Class Diversity"<br>画像の認識・理解シンポジウム (MIRU), PS2-42, 2016</p>
+      </li>
+      <li>
+        <p>酒井 利晃, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"非線形最小化によるグラフのモデルの構築と画像認識"<br>電子情報通信学会2016年総合大会講演論文集, D-12-96, 2016</p>
+      </li>
+      <li>
+        <p>Shuto Shinbo, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Accuracy Improvement of Character Recognition Using Generated Samples by Morphing"<br>平成27年度電気関係学会東北支部連合大会講演論文集, 2A12, 2015<br><a href="http://www.ecei.tohoku.ac.jp/ieee-sendai/event/2015.html"><strong>[<font color="red">The Best Paper Prize</font>]</strong></a></p>
+      </li>
+      <li>
+        <p>Shun Chiba, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Gaze Detection in Omnidirectional Scene by Iterative Image Matching"<br>平成27年度電気関係学会東北支部連合大会講演論文集, 2A11, 2015</p>
+      </li>
+      <li>
+        <p>Kento Tonosaki, Yoshihiro Sugaya, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Survey of Guide Plates and Fundamental Study of Map Image Analysis for Indoor Navigation"<br>平成27年度電気関係学会東北支部連合大会講演論文集, 1E05, 2015</p>
+      </li>
+      <li>
+        <p>小笠原 和也, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"顕著性マップとGrabCutによる注目物体抽出を用いた動画像符号化"<br>平成27年度電気関係学会東北支部連合大会講演論文集, 2D10, 2015</p>
+      </li>
+      <li>
+        <p>千葉 駿, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"アイトラッカと全方位カメラを用いた環境中の視点位置推定"<br>電子情報通信学会技術研究報告, PRMU2014-134, vol.114, no.454, pp.101-102, 2015</p>
+      </li>
+      <li>
+        <p>大島 康嗣, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"ストローク幅特徴を用いた情景画像中の文字検出"<br>電子情報通信学会技術研究報告, PRMU2014-133, vol.114, no.454, pp.99-100, 2015</p>
+      </li>
+      <li>
+        <p>石森 亮輔, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"画像抽象化による分割圧縮効果改善の検討"<br>電子情報通信学会技術研究報告, PRMU2014-132, vol.114, no.454, pp.97-98, 2015</p>
+      </li>
+      <li>
+        <p>鳥羽 修平, 工藤 裕貴, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"動画像を用いた超低解像度文字認識"<br>電子情報通信学会技術研究報告, PRMU2014-131, vol.114, no.454, pp.95-96, 2015</p>
+      </li>
+      <li>
+        <p>吉田 大樹, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"電子基板の欠陥検査のための文字認識"<br>平成27年度電気関係学会東北支部連合大会講演論文集, 1E06, 2015</p>
+      </li>
+      <li>
+        <p>川村 思織, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"補助線を利用した文字領域抽出"<br>電子情報通信学会技術研究報告, PRMU2013-152, vol.113, no.431, pp.119-120, 2014</p>
+      </li>
+      <li>
+        <p>石森 亮輔, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"オブジェクトベースの符号化のための画像抽象化を用いた分割圧縮"<br>画像符号化シンポジウム予稿集, P-4-11, 2014</p>
+      </li>
+      <li>
+        <p>野末 洋佑, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"文字パラメータを利用した動画像中の文字の高効率符号化"<br>画像符号化シンポジウム予稿集, P-2-11, 2014</p>
+      </li>
+      <li>
+        <p>Shuhei Toba, Hirotaka Kudo, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Ultra-Low Resolution Character Recognition with Increased Training Data and Image Enhancement"<br>平成26年度電気関係学会東北支部連合大会講演論文集, 2A18, 2014</p>
+      </li>
+      <li>
+        <p>Tatsunori Tsuchiya, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Automatic Generation of Kanji Fonts from Sample Designs"<br>平成26年度電気関係学会東北支部連合大会講演論文集, 2A17, 2014</p>
+      </li>
+      <li>
+        <p>Yosuke Nozue, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"A Video Coding Method for Scene Text"<br>平成26年度電気関係学会東北支部連合大会講演論文集, 2A19, 2014</p>
+      </li>
+      <li>
+        <p>石森 亮輔, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"抽象化を用いた画像圧縮のための領域分割"<br>平成26年度電気関係学会東北支部連合大会講演論文集, 2H14, 2014</p>
+      </li>
+      <li>
+        <p>大島 康嗣, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"全方位情景画像のための2段階文字列検出"<br>画像の認識・理解シンポジウム (MIRU), SS1-42, 2014</p>
+      </li>
+      <li>
+        <p>鳥羽 修平, 工藤 裕貴, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"ぼけ除去及び複数フレームを利用した超低解像度文字認識"<br>画像の認識・理解シンポジウム (MIRU), SS2-50, 2014</p>
+      </li>
+      <li>
+        <p>土屋 達徳, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"サンプルデザインからの漢字フォントの自動生成"<br>画像の認識・理解シンポジウム (MIRU), SS3-17, 2014</p>
+      </li>
+      <li>
+        <p>川村 思織, <u><strong>宮崎 智</strong></u>, 菅谷 至寛, 大町 真一郎<br>"補助線を利用した文字領域抽出"<br>画像の認識・理解シンポジウム (MIRU), SS3-45, 2014</p>
+      </li>
+      <li>
+        <p><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi, Hirotomo Aso<br>"Structure Extraction from Multiple Decorative Character Images"<br>平成21年度電気関係学会東北支部連合大会講演論文集, 2A-11, 2009<br><a href="http://www.ecei.tohoku.ac.jp/ieee-sendai/event/2009.html"><font color="red">The Best Paper Prize</font></a></p>
+      </li>
+      <li>
+        <p><u><strong>宮崎 智</strong></u>, 大町 真一郎, 阿曽 弘具<br>"共通拡大グラフによる飾り文字画像群からの文字構造抽出"<br>画像の認識・理解シンポジウム論文集, IS1-16, pp.506-512, 2009</p>
+      </li>
+      <li>
+        <p><u><strong>宮崎 智</strong></u>, 大町 真一郎, 阿曽 弘具<br>"重み付き最小共通スーパーグラフによるシルエット画像の構造抽出"<br>画像の認識・理解シンポジウム論文集, IS5-3, pp.1408-1413, 2008</p>
+      </li>
+    </ol>
+    <h1 id="exhibition"><a class="anchor" aria-hidden="true" tabindex="-1" href="#exhibition"><span class="octicon octicon-link"></span></a>Exhibition</h1>
+    <ol reversed>
+      <li>
+        全方位文字認識技術（全方位に存在する文字を高精度かつリアルタイムに認識するデモシス
+        テム）の出展, 最先端IT・エレクトロニクス総合展（CEATEC JAPAN）, 2014 年10 月
+        7–8 日
+      </li>
+      <li>
+        コンピュータと人が融和する文字・文書メディアの利用技術（超低解像度文字を高精度に認
+        識するデモシステム）の出展, 東北大学イノベーションフェア, 2014 年1 月28 日
+      </li>
+      <li>
+        人間調和型の文字検出および認識手法（人間が見た文字を検出し認識するデモシステム）の
+        出展, 東北大学電気・情報東京フォーラム, 2013 年11 月25 日
+      </li>
+    </ol>
+    <h1 id="awards"><a class="anchor" aria-hidden="true" tabindex="-1" href="#awards"><span class="octicon octicon-link"></span></a>Awards</h1>
+    <ol reversed>
+      <li>
+        <p>石田實記念財団研究奨励賞, 2021 <a href="./imgs/ishida_2021.pdf"><strong>[賞状]</strong></a></p>
+      </li>
+      <li>
+        <p>The Eighth International Conferences on Pervasive Patterns and Applications, Best Paper Award (March 22, 2016)<br>Kento Tonosaki, Yoshihiro Sugaya, <u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi<br>"Indoor Localization by Map Matching Using One Image of Information Board"<br>Proceedings of The Eighth International Conferences on Pervasive Patterns and Applications (PATTERNS), pp.22-26, 2016 <a href="http://www.iaria.org/conferences2016/AwardsPATTERNS16.html"><strong>[URL]</strong></a></p>
+      </li>
+      <li>
+        <p>The Eighth International Conferences on Creative Content Technologies, Best Paper Award (March 22, 2016)<br>Kazuya Ogasawara, <u><strong>Tomo Miyazaki</strong></u>, Yoshihiro Sugaya, Shinichiro Omachi<br>"Object-based Video Coding for Arbitrary Shape by Visual Saliency and Temporal Correlation"<br>Proceedings of The Eighth International Conference on Creative Content Technologies (CONTENT), pp.13-16, 2016 <a href="http://www.iaria.org/conferences2016/AwardsCONTENT16.html"><strong>[URL]</strong></a></p>
+      </li>
+      <li>
+        <p>IEEE Sendai Section, The Best Paper Prize (December 7, 2009)<br><u><strong>Tomo Miyazaki</strong></u>, Shinichiro Omachi, Hirotomo Aso<br>"Structure Extraction from Multiple Decorative Character Images"<br>Tohoku-Section Joint Convention Record of Institutes of Electrical and Information Engineers, 2A-11, 2009 <a href="http://www.ecei.tohoku.ac.jp/ieee-sendai/event/2009.html"><strong>[URL]</strong></a></p>
+      </li>
+    </ol>
+    <h1 id="patent"><a class="anchor" aria-hidden="true" tabindex="-1" href="#patent"><span class="octicon octicon-link"></span></a>Patent</h1>
+    <ol reversed>
+      <li>
+        <p>特願2020-152161，特開2022-046226, 特許第7535731号<br>魚脂肪量推定システム、魚脂肪量推定装置、及び、魚脂肪量推定方法<br>大町真一郎, 佐野修弥, <u><strong>宮崎 智</strong></u>, 菅谷至寛, 関口尚大, 山下龍麿, 横山桂一郎, 本田光正<br>2020年9月10日出願，2022年3月23日公開</p>
+      </li>
+      <li>
+        <p>特願2018-018601，特開2019-135624, 特許第6890789号<br>魚選別装置、魚選別方法、魚種類推定装置、及び、魚種類推定方法<br>大町真一郎, 長岡禎人, <u><strong>宮崎 智</strong></u>, 菅谷至寛, 山下龍麿, 菅原道晴, 小野寺政行<br>2018年2月5日出願，2019年8月15日公開</p>
+      </li>
+      <li>
+        <p>特願2016-056139，特開2017-173001，特許第6653507号<br>情報端末、位置推定方法、および位置推定プログラム<br>菅谷 至寛, 外崎 健人, 大町 真一郎, <u><strong>宮崎 智</strong></u><br>2016年3月18日出願, 2017年9月28日公開</p>
+      </li>
+    </ol>
+    <h1 id="misc"><a class="anchor" aria-hidden="true" tabindex="-1" href="#misc"><span class="octicon octicon-link"></span></a>Misc</h1>
+    <ol reversed>
+      <li>
+        <p>大町真一郎, 宮崎 智<br>"情景画像中テキストの品質評価とその応用"<br>画像ラボ, vol.36, no.6, pp.14-19, June 2025</p>
+      </li>
+      <li>
+        <p>大町真一郎, 宮崎 智<br>"情景画像中の重要テキストの検出と伝送"<br>画像ラボ, vol.34, no.4, pp.17-22, April 2023</p>
+      </li>
+      <li>
+        <p><a href="http://researchmap.jp/kitamoto/">北本 朝展</a>, <a href="https://researchmap.jp/tkasasagi">カラーヌワット タリン</a>, <u><strong>宮崎 智</strong></u>, <a href="https://researchmap.jp/read0042033">山本　和明</a><br>"文字データの分析――機械学習によるくずし字認識の可能性とそのインパクト――"<br>電子情報通信学会会誌, Vol.102 No.6pp.563-568, 2019 <a href="https://www.journal.ieice.org/summary.php?id=k102_6_563&#x26;year=2019&#x26;lang=J"><strong>[paper]</strong></a></p>
+      </li>
+      <li>
+        <p><u><strong>宮崎 智</strong></u>, 川村 思織, 菅谷 至寛, 大町 真一郎<br>"ユーザ入力の補助線による情景画像からの高精度文字抽出"<br>画像ラボ, 2017年10月号, pp.37-42</p>
+      </li>
+    </ol>
+    <script>/*! @uiw/copy-to-clipboard v1.0.12 | MIT (c) 2021 Kenny Wang | https://github.com/uiwjs/copy-to-clipboard.git */
+!function(e,t){"object"==typeof exports&&"undefined"!=typeof module?module.exports=t():"function"==typeof define&&define.amd?define(t):(e="undefined"!=typeof globalThis?globalThis:e||self).copyTextToClipboard=t()}(this,(function(){"use strict";return function(e,t){const o=document.createElement("textarea");o.value=e,o.setAttribute("readonly",""),o.style={position:"absolute",left:"-9999px"},document.body.appendChild(o);const n=document.getSelection().rangeCount>0&&document.getSelection().getRangeAt(0);o.select();let c=!1;try{c=!!document.execCommand("copy")}catch(e){c=!1}document.body.removeChild(o),n&&document.getSelection&&(document.getSelection().removeAllRanges(),document.getSelection().addRange(n)),t&&t(c)}}));
+
+function copied(target, str) {
+  target.classList.add('active');
+  copyTextToClipboard(target.dataset.code, function() {
+    setTimeout(() => {
+      target.classList.remove('active');
+    }, 2000);
+  });
+}</script>
+  </div></body>
+</html>
