@@ -8,7 +8,7 @@
    "Class-agnostic 3D instance segmentation by granularity-consistent automatic 2D mask tracking"  
    *Pattern Recognition*, vol. 185, 2027 [**[paper]**](https://doi.org/10.1016/j.patcog.2026.115393)  **IF: 9.1**
 
-1. [Hiroshi Hoshijima](https://researchmap.jp/read0112297?lang=en), <u>**Tomo Miyazaki**</u>, Shinichiro Omachi, [Daisuke Konno](https://researchmap.jp/konnodaisuke?lang=ja),[Shigekazu Sugino](https://researchmap.jp/7000014695?lang=ja), [Masanori Yamauchi](https://researchmap.jp/123412341234), Toshiya Shiga, [Kentaro Mizuta](https://researchmap.jp/read0138550)  
+1. [Hiroshi Hoshijima](https://researchmap.jp/read0112297?lang=en), <u>**Tomo Miyazaki**</u>, Shinichiro Omachi, [Daisuke Konno](https://researchmap.jp/konnodaisuke?lang=ja), [Shigekazu Sugino](https://researchmap.jp/7000014695?lang=ja), [Masanori Yamauchi](https://researchmap.jp/123412341234), Toshiya Shiga, [Kentaro Mizuta](https://researchmap.jp/read0138550)  
   "Machine learning-based prediction of postoperative nausea and vomiting after spinal anesthesia: A retrospective observational study"  
 *PLoS One* vol. 21, no. 8, 2026 [**[paper]**](https://doi.org/10.1371/journal.pone.0333162) 
 
