@@ -20,6 +20,7 @@ jobs:
         with:
           source: index.md
           output: myout.html
+	  dark-mode: false
 
       - name: Commit and push generated HTML
         run: |
