@@ -820,3 +820,12 @@
 4. <u>**宮崎 智**</u>, 川村 思織, 菅谷 至寛, 大町 真一郎  
    "ユーザ入力の補助線による情景画像からの高精度文字抽出"  
    画像ラボ, 2017年10月号, pp.37-42
+
+
+<a href="#" style="position: fixed; bottom: 24px; right: 24px; background: #333; color: #fff; padding: 10px 16px; border-radius: 24px; text-decoration: none; font-size: 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.25);">↑ TOP</a>
+
+<style>
+  html {
+    scroll-behavior: smooth;
+  }
+</style>
