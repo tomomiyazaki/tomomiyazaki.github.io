@@ -21,6 +21,9 @@ jobs:
           source: index.md
           output: index.html
           dark-mode: false
+          footer: |
+            <style>html{scroll-behavior:smooth;}</style>
+            <a href="#" style="position:fixed;bottom:24px;right:24px;background:#333;color:#fff;padding:10px 16px;border-radius:24px;text-decoration:none;font-size:14px;box-shadow:0 2px 6px rgba(0,0,0,0.25);">↑ TOP</a>
 
       - name: Convert Markdown to HTML
         uses: jaywcjlove/markdown-to-html-cli@main
@@ -28,6 +31,10 @@ jobs:
           source: publications.md
           output: publications.html
           dark-mode: false
+          footer: |
+            <style>html{scroll-behavior:smooth;}</style>
+            <a href="#" style="position:fixed;bottom:24px;right:24px;background:#333;color:#fff;padding:10px 16px;border-radius:24px;text-decoration:none;font-size:14px;box-shadow:0 2px 6px rgba(0,0,0,0.25);">↑ TOP</a>
+
 
       - name: Add reversed attribute to ol in publications.html
         run: sed -i 's/<ol>/<ol reversed>/g' publications.html
