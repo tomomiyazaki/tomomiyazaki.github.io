@@ -3,7 +3,7 @@ name: Convert markdown to HTML
 on:
   push:
     branches:
-      - main
+      - master
 
 jobs:
   build:
