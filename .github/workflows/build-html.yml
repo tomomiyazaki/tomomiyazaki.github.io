@@ -1,5 +1,24 @@
-- name: Converts Markdown to HTML
-  uses: jaywcjlove/markdown-to-html-cli@main
-  with:
-    source: README-zh.md
-    output: coverage/action.html
+name: Convert Markdown to HTML
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # 変換後のHTMLをリポジトリに保存するために必要
+
+    steps:
+      # 1. リポジトリのコードを取得
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 2. MarkdownをHTMLに変換
+      - name: Convert Markdown to HTML
+        uses: jaywcjlove/markdown-to-html-cli@main
+        with:
+          source: README.md
+          output: test.html
