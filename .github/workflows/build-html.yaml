@@ -19,13 +19,23 @@ jobs:
         uses: jaywcjlove/markdown-to-html-cli@main
         with:
           source: index.md
-          output: myout.html
+          output: index.html
           dark-mode: false
+
+      - name: Convert Markdown to HTML
+        uses: jaywcjlove/markdown-to-html-cli@main
+        with:
+          source: publications.md
+          output: publications.html
+          dark-mode: false
+
+      - name: Add reversed attribute to ol in publications.html
+        run: sed -i 's/<ol>/<ol reversed>/g' publications.html
 
       - name: Commit and push generated HTML
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add myout.html
-          git diff --staged --quiet || git commit -m "Update myout.html"
+          git add index.html publications.html
+          git diff --staged --quiet || git commit -m "Update HTML files"
           git push
