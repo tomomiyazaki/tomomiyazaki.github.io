@@ -4,6 +4,10 @@
 
 # Journal
 
+1. [Yongsong Huang](https://hyongsong.work/), <u>**Tomo Miyazaki**</u>, [Xiaofeng Liu](https://medicine.yale.edu/profile/xiaofeng-liu/), Shinichiro Omachi  
+   "GPSMamba: Synergizing Global Phase and Spectral Guidance for Infrared Image Super-Resolution"  
+   *IEEE Transactions on Geoscience and Remote Sensing*, vol. 64, pp. 5015015-5015015, 2026  [**[paper]**](https://doi.org/10.1109/TGRS.2026.3758581)  **IF: 9.4**
+
 1. [Juan Wang](https://wangjuansan.github.io/), [Yasutomo Kawanishi](https://yasutomo57jp.github.io/), <u>**Tomo Miyazaki**</u>, [Zhijie Wang](https://scholar.google.com/citations?user=jjCm-hQAAAAJ&hl=en), Shinichiro Omachi  
    "Class-agnostic 3D instance segmentation by granularity-consistent automatic 2D mask tracking"  
    *Pattern Recognition*, vol. 185, 2027 [**[paper]**](https://doi.org/10.1016/j.patcog.2026.115393)  **IF: 9.1**
@@ -12,7 +16,7 @@
   "Machine learning-based prediction of postoperative nausea and vomiting after spinal anesthesia: A retrospective observational study"  
 *PLoS One* vol. 21, no. 8, 2026 [**[paper]**](https://doi.org/10.1371/journal.pone.0333162) 
 
-1. Yongsong Huang, <u>**Tomo Miyazaki**</u>, Zhengmi Tang, Kaiyuan Jiang, Yaohou Fan, Dongming Yu, Shinichiro Omachi  
+1. [Yongsong Huang](https://hyongsong.work/), <u>**Tomo Miyazaki**</u>, Zhengmi Tang, Kaiyuan Jiang, Yaohou Fan, Dongming Yu, Shinichiro Omachi  
    "Radiograph super-resolution with pixel-level masked D-MNet transformer"  
    *APSIPA Transactions on Signal and Information Processing*, Vol. 15 No. 2 pp. 21–38, 2026 [**[paper]**](https://doi.org/10.1108/ATSIP-06-2025-0055) **IF: 2.1**
 

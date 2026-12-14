@@ -35,7 +35,7 @@ I am especially interested in recognizing visual objects with their structure.
 Also structural data, such as chemical compounds, is my research target.
 
 # Publications
-
+- [GPSMamba: Synergizing Global Phase and Spectral Guidance for Infrared Image Super-Resolution](https://doi.org/10.1109/TGRS.2026.3758581), *IEEE TGRS*, 2026
 - [Class-agnostic 3D instance segmentation by granularity-consistent automatic 2D mask tracking](https://doi.org/10.1016/j.patcog.2026.115393), *Pattern Recognition*, 2026
 - [Improving Adversarial Robustness via Activation Amplification and Attenuation](https://doi.org/10.1007/978-3-032-37132-4_38), ECCV, 2026
 - [POCA: Pareto-Optimal Curriculum Alignment for Visual Text Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_POCA_Pareto-Optimal_Curriculum_Alignment_for_Visual_Text_Generation_CVPR_2026_paper.html), CVPR, 2026
